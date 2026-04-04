@@ -1,4 +1,6 @@
-This is an example of where the 5 Pin DIN connector is located.  This typically is a male and female, which can be simply and safely unplugged and the WREN plugged in between.
+This is an example of where the 5 Pin DIN connector is located.  
+
+This typically is a male and female, which can be simply and safely unplugged and the WREN plugged in between.
 
 Would always recommend disconnecting the mains power to the chair first
 
