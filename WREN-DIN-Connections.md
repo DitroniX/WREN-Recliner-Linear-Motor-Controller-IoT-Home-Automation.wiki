@@ -1,0 +1,3 @@
+These are typical Electric Chair Connections
+
+![typical Electric Chair Connections](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20DIN%20Connections.png)
