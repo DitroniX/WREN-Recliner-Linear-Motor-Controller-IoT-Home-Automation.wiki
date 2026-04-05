@@ -2,12 +2,15 @@ The **WREN** board under goes a range of software and hardware safety testing.
 
 Independent of the ESP32-C5, the WREN board has an electronic hardware safety circuit which monitors a range of sensors and if tripped, will lock out the board.  These include:
 
+ - Low Voltage Electrical Safety
  - Overload Electronic Hardware Lockout
  - Thermal Overload
  - Voltage Overload
  - Current Overload
  
 Physical testing is completed on a range of test beds and environments, to ensure the boards safe operation.
+
+The Electronic Hardware Lockout operates independently of the MCU.  It does though provide an alert signal to the MCU.
 
 Example of some bench testing of the original WREN 12S:
 
