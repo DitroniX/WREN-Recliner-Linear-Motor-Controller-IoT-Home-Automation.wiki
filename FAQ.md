@@ -24,7 +24,15 @@ Yes, you can control the **WREN** from ESPHome.
 
 ## Can the **WREN** accept both buttons and MQTT control of the chair?
 
-Yes, as the buttons are treated like normal inputs, you can control the chair, bed etc., from either phyical buttons, or software, such as MQTT, ESPHome etc.
+Yes, as the buttons are treated like normal inputs, you can control the chair, bed etc., from either physical buttons, or software, such as MQTT, ESPHome etc.
+
+## Where do I put the **WREN**?
+
+As the **WREN** board itself is small, and is design to fit inside an enclosure, the **WREN** is safely tucked away under the chair.
+
+## I have a Home Cinema, can I use a **WREN** top control ALL chairs?
+
+Yes, your Home Cinema automation could easily control all chairs, singly or all at the same time.
 
 ## Can I program the **WREN** board in Arduino IDE?
 
