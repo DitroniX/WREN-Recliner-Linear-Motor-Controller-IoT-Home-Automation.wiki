@@ -28,6 +28,12 @@ Yes, you can control the **WREN** from ESPHome.
 
 Yes, as the buttons are treated like normal inputs, you can control the chair, bed etc., from either physical buttons, or software, such as MQTT, ESPHome etc.
 
+## Does **WREN** provide smooth motor control?
+
+Yes, **WREN** linear motor control electronics for safety and quality control, as opposed to using a low cost relay control.
+
+This means the **WREN** safely senses the linear motor movement for over-loading, over-current, over-temperature etc.
+
 ## Can I control **WREN** via DMX?
 
 Yes, as DMX and DMX512 uses the industry standard RS485, you can now directly control **WREN**.
