@@ -66,6 +66,14 @@ You can safely have both connected, as the supplies are isolated via diodes on b
 
 No additional power supply is required. **WREN** takes it’s DC power from the existing recliner 24V, or 29V, DC Power Supply, through the DIN connector.
 
+## Can my chair buttons, be used to control all chairs simultaneously?
+
+Yes, as the buttons and motor control are separated within **WREN**, you could create this functionality using Home Automation, or even using the RS485 interface control between attached **WREN** boards.
+
+## Can I operated chairs from my phone?
+
+Yes, using Home Automation, or even the built-in **WREN** ESP32-C5 Bluetooth, you could control the **WREN**.  Custom Arduino or ESPHome firmware will be required.
+
 ## My recliner uses side of chair buttons, which has a USB charging socket built in. Will these still work?
 
 Yes, both the existing chair buttons, and USB charging socket, will still work when **WREN** is plugged in.
