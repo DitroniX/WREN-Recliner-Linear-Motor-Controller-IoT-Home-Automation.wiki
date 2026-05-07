@@ -56,6 +56,12 @@ Yes, your Home Cinema automation could easily control all chairs, singly or all 
 
 Yes, the **WREN** board can be thought of as an ESP32-C5 SDK developer board, so you can use any development platforms like Arduino IDE, Platform IO, ESPHome, Espressif IoT Development Framework (ESP-IDF) etc.
 
+## When developing code for the **WREN**, can the board run from USB 5V?
+
+Yes, the board can run from USB 5V, and/or, the DC from the chair.   
+
+You can safely have both connected, as the supplies are isolated via diodes on board.
+
 ## Does **WREN** require a Power Supply?
 
 No additional power supply is required. **WREN** takes it’s DC power from the existing recliner 24V, or 29V, DC Power Supply, through the DIN connector.
