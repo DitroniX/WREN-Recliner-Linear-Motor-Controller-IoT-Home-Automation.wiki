@@ -6,6 +6,8 @@ Yes, all existing buttons are captured and used in exactly the same way as they 
 
 The buttons on the chair, or remote wired handset, are fed into the **WREN** board and will work in the same way as they do now but with additional functionality.
 
+An example is to double tap and force the chair into an upright position, or even to fully extend, ready for your home cinema experience.
+
 ## Can you add multiple pressing of buttons, to add additional functionality?
 
 Yes, you can treat the chair buttons, as if they are just 'tactile buttons' on inputs to an MCU. 
