@@ -26,6 +26,14 @@ Yes, you can control the **WREN** from ESPHome.
 
 Yes, as the buttons are treated like normal inputs, you can control the chair, bed etc., from either physical buttons, or software, such as MQTT, ESPHome etc.
 
+## Can I control **WREN** via DMX?
+
+Yes, as DMX and DMX512 uses the industry standard RS485, you can now directly control **WREN**.
+
+The new **WREN** has a standard RS485 interface on the board.
+
+You can equally 'parallel' all the **WREN** RS485 interfaces and still individually, or group, all the **WREN** boards, via RS485 or DMX.
+
 ## Where do I put the **WREN**?
 
 As the **WREN** board itself is small, and is design to fit inside an enclosure, the **WREN** is safely tucked away under the chair.
