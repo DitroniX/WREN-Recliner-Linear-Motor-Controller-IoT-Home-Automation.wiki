@@ -1,5 +1,7 @@
 # Welcome to the **WREN** FAQ
 
+![WREN Board](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20-%20Board.png)
+
 ## Are the chair, or remote wired handset, buttons captured and still used?
 
 Yes, all existing buttons are captured and used in exactly the same way as they are now.
