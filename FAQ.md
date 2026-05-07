@@ -10,7 +10,7 @@ The buttons on the chair, or remote wired handset, are fed into the **WREN** boa
 
 Yes, you can treat the chair buttons, as if they are just 'tactile buttons' on inputs to an MCU. 
 
-This means you could detect singe, double etc. pressing of buttons and the **WREN** firmware can detect these and ad functionality as needed.
+This means you could detect singe, double etc. pressing of buttons and the **WREN** firmware can detect these and add functionality as needed.
 
 ## Can the **WREN** work on an electric bed?
 
