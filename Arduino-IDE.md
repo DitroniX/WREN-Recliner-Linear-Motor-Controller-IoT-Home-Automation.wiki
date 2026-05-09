@@ -10,7 +10,7 @@ The Arduino IDE does not auto detect the connected board but easily allows you t
 
 ### COM Serial Port Monitor
 
-_NB. A super Windows utility can be found [here](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor/wiki/COM-Serial-Port-Monitor), which will automatically monitor the com serial port(s) and display any changes._
+_NB. A super Windows utility can be found [here](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/COM-Serial-Port-Monitor), which will automatically monitor the com serial port(s) and display any changes._
 
 ### Powering the Board
 
