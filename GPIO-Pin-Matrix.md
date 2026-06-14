@@ -1,6 +1,6 @@
 ## WREN C5 GPIO Pin Matrix
 
-### WREN ESP32-C5 GPIO
+## WREN ESP32-C5 GPIO
 
 ![WREN C5 Pin Matrix](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20C5%20Pin%20Matrix.png)
 
@@ -41,7 +41,7 @@
  - LED Amber (Test) P7
  - LED GREEN GP27
 
-### TCA6408A GPIO Expander
+## TCA6408A GPIO Expander
 
 ![TCA6408A GPIO Expander Pin Matrix](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20C5%20TCA6408A%20Pin%20Matrix.png)
 
