@@ -4,10 +4,6 @@
 
 ![WREN C5 Pin Matrix](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20C5%20Pin%20Matrix.png)
 
-### TCA6408A GPIO Expander
-
-![TCA6408A GPIO Expander Pin Matrix](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20C5%20TCA6408A%20Pin%20Matrix.png)
-
 ### I2C
 
  - SDA GP2
@@ -36,6 +32,19 @@
  - EN2 GP6 
  - SFLAG GP10
 
+### GPIO
+
+ - External GPIO GP15
+
+### LEDs
+
+ - LED Amber (Test) P7
+ - LED GREEN GP27
+
+### TCA6408A GPIO Expander
+
+![TCA6408A GPIO Expander Pin Matrix](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20C5%20TCA6408A%20Pin%20Matrix.png)
+
 ### Linear Motor Drivers - Outputs
 
  - EN_1 P0 
@@ -46,15 +55,5 @@
  - OUT_2B P5 
  - User Test Point P6 
  - User Test LED P7
-
-### GPIO
-
- - External GPIO GP15
-
-### LEDs
-
- - LED Amber (Test) P7
- - LED GREEN GP27
-
 
 
