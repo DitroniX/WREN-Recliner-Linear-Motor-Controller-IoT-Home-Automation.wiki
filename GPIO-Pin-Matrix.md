@@ -34,11 +34,11 @@
 
 ### GPIO
 
- - External GPIO GP15
+ - Temperature Alarm GP7
 
 ### LEDs
 
- - LED Amber (Test) P7
+
  - LED GREEN GP27
 
 ## TCA6408A GPIO Expander
@@ -53,7 +53,9 @@
  - EN_2 P3 
  - OUT_2A P4 
  - OUT_2B P5 
+
+
  - User Test Point P6 
- - User Test LED P7
+ - LED Amber (Test) P7
 
 
