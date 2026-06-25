@@ -59,3 +59,29 @@
  - LED Amber (Test) P7
 
 
+### Logic
+
+	// Motor 1
+	EN1      -> output |= (1 << 0);
+	OPEN1    -> output |= (1 << 1);
+	CLOSE1   -> output |= (1 << 2);
+
+	// Motor 2
+	EN2      -> output |= (1 << 3);
+	OPEN2    -> output |= (1 << 4);
+	CLOSE2   -> output |= (1 << 5);
+
+Output Byte
+
+Meaning
+
+	`0x03` EN1 + OPEN1
+	`0x05` EN1 + CLOSE1 
+	
+	`0x18` EN2 + OPEN2
+	`0x28` EN2 + CLOSE2 
+	
+	`0x1B` Both motors OPEN 
+	`0x2D`  Both motors CLOSE 
+
+
