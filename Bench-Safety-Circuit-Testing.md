@@ -15,3 +15,8 @@ The Electronic Hardware Lockout operates independently of the MCU.  It does thou
 Example of some bench testing of the original WREN 12S:
 
 ![Example of some WREN Bench testing](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%2012S%20SDK%20%20Production%20Electrical%20Testing.jpg)
+
+
+### WREN Test Jig example with Controller
+
+![WREN Test Jig with Controller](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20Test%20Jig%20with%20Controller.jpg)
