@@ -13,3 +13,5 @@ WREN C5 plugs in line with a compatible electric recliner. Keep using the origin
 For a home cinema, fit one WREN C5 per compatible seat. Link the controllers over RS-485 to bring the row into your automation setup while keeping the original controls at each seat.
 
 ![Three home cinema recliners, each with its own WREN C5 controller, linked over RS-485](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/wren-c5-home-cinema.png)
+
+[See how to link WREN C5 controllers over RS-485](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/RS485-Control)
