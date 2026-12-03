@@ -17,6 +17,6 @@ Route the bus as a single run and keep any short branches to a minimum. Where te
 
 Fit one WREN C5 per compatible seat. The A and B pair carries communications between the controllers. Each WREN still connects to its own recliner. Use compatible firmware and matching communication settings on the bus, with a distinct address or channel for each seat if your control setup uses addressing. Test each seat on its own before trying group control.
 
-![Three home cinema recliners with one WREN C5 controller per seat, linked over RS-485](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/wren-c5-home-cinema.png?raw=true)
+![Three home cinema recliners with one WREN C5 controller per seat, linked over RS-485](https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Datasheets%20and%20Information/wren-c5-home-cinema-rounded.svg)
 
 For integration examples, see [Home Assistant and ESPHome](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Home-Assistant-and-ESPHome) and the [WREN FAQ](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/FAQ).
