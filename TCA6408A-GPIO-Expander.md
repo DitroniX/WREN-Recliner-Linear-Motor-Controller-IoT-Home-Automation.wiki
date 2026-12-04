@@ -10,13 +10,13 @@ Platform IO and Arduino code may use this excellent library from Rob Tillaart
 
 [https://github.com/RobTillaart/TCA6408A_RT)](https://github.com/RobTillaart/TCA6408A_RT)
 
-Code examples maybe found in the WREN Code folder:
+Code examples may be found in the WREN Code folder:
 
 [https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code)
 
 ## Home Assistant (Work in Progress)
 
-The code for Home Assistant (ESPHome), maybe found here:
+The code for Home Assistant (ESPHome), may be found here:
 
 [https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code)
 
