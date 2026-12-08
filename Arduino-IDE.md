@@ -1,38 +1,51 @@
-Configuration and setup of the **WREN** to **Arduino IDE** is straight forward.
+# Arduino IDE for WREN C5
 
-[For PlatformIO Go here.](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/PlatformIO-ESP32%E2%80%90C5)
+Use Arduino IDE to build and upload development sketches for the WREN ESP32-C5. If you want to install or restore the released WREN C5 Home firmware, use the factory binary and USB flashing procedure. [WREN C5 Home firmware guide](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board)
 
-### Arduino Configuration
+[Install board support](#install-esp32-board-support) · [Connect and select the board](#connect-and-select-the-board) · [Verify and upload](#verify-and-upload-a-sketch) · [Troubleshooting](#troubleshooting)
 
-The Arduino IDE does not auto detect the connected board but easily allows you to manually set the board.
+## Install ESP32 board support
 
-![](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/Arduino%20IDE%20ESP32-C5%20Board%20and%20Port.png)
+1. Open **Preferences** in Arduino IDE and add Espressif’s stable package URL to **Additional Boards Manager URLs**.
+2. Open **Boards Manager**, search for **esp32**, and install **esp32 by Espressif Systems**. Choose a version with ESP32-C5 support.
+3. Restart Arduino IDE if the new board choices do not appear.
 
-### COM Serial Port Monitor
+Package URL: <https://espressif.github.io/arduino-esp32/package_esp32_index.json>
 
-_NB. A super Windows utility can be found [here](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/COM-Serial-Port-Monitor), which will automatically monitor the com serial port(s) and display any changes._
+[Espressif Arduino-ESP32 installation instructions](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html)
 
-### Powering the Board
+## Connect and select the board
 
-The **WREN** board maybe powered from either USB, so simply connect your board.  
+For a first USB bench test, disconnect the motor loads. Use a USB data cable and connect to the WREN C5’s USB-C UART port.
 
-You may also power the board from the external DC input 5-20V, and safely plug in the USB at the same time.   These are all diode protected.
+1. Under **Tools → Board**, choose **ESP32C5 Dev Module** or the equivalent ESP32-C5 development profile supplied by the installed package.
+2. Under **Tools → Port**, choose the serial port that appears when the board is plugged in. On Windows it appears as a COM port.
 
-### Connect the Board
+![ESP32-C5 board selection in Arduino IDE](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/Arduino%20ESP32C5%20Dev%20Selection.png)
 
-Select the COM Serial port and then Search the ESP32-C5 device.
+![Board and serial port picker in Arduino IDE](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/Arduino%20IDE%20ESP32-C5%20Board%20and%20Port.png)
 
-Normal use is the right hand Type C USB.  This is connected to the on-board UART.  The port will provide both a COM port and allow you to display the serial print output with Arduino IDE.
+## Verify and upload a sketch
 
-### Select the Board
+1. Open a sketch from the Arduino examples folder. Follow the example’s library and configuration notes.
+2. Click **Verify** to compile, then **Upload** to flash the board. Uploading a sketch replaces the application currently running on the board.
+3. Open **Serial Monitor** and match the baud rate to the sketch’s serial configuration. If startup output has already passed, reset the board with the monitor open.
 
-Set the BOARD to any **ESP32-C5**.  Example board options include:
-	 
- 1. ESP32C5 Dev Board
+[WREN C5 Arduino examples](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/Arduino)
 
-![](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/Arduino%20ESP32C5%20Dev%20Selection.png)
+## Troubleshooting
 
-### Good to start coding
+| Symptom | Check |
+| --- | --- |
+| ESP32-C5 is missing from the board menu | Check that the Espressif package is installed and supports ESP32-C5. |
+| No serial port appears | Use a known USB data cable and the board’s UART USB-C port. Unplug and reconnect to identify which port appears. |
+| The port is busy | Close other serial monitors or terminal programs using it. |
+| Upload stalls at Connecting | Check the selected port. If the board uses BOOT and RESET buttons, hold **BOOT**, tap **RESET**, then release **BOOT** and retry. |
+| Serial text is unreadable | Match the monitor baud rate to the sketch. |
 
-You are now ready to start flashing existing code examples, or developing your own.
+## Related guides
 
+- [PlatformIO for ESP32-C5](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/PlatformIO-ESP32%E2%80%90C5)
+- [COM Serial Port Monitor](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/COM-Serial-Port-Monitor)
+- [WREN C5 GPIO pin matrix](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/GPIO-Pin-Matrix)
+- [Home Assistant and ESPHome](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Home-Assistant-and-ESPHome)
