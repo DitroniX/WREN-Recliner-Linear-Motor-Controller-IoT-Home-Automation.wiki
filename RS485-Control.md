@@ -70,4 +70,4 @@ For integration examples, see [Home Assistant and ESPHome](https://github.com/Di
 | Jog, timed travel, presets | Opcodes 0x12, 0x13, 0x14 | Reserved for future design |
 | Identity, telemetry, device name, group setting | Opcodes 0x01–0x06 | Use WREN RS485, Bluetooth or Home Assistant |
 
-[DMX Control](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/wiki/DMX-Control)
+[DMX Control](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/DMX-Control)
