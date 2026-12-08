@@ -1,6 +1,8 @@
 # Arduino IDE for WREN C5
 
-Use Arduino IDE to build and upload development sketches for the WREN ESP32-C5. If you want to install or restore the released WREN C5 Home firmware, use the factory binary and USB flashing procedure. [WREN C5 Home firmware guide](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board)
+Use Arduino IDE to build and upload development sketches for the WREN ESP32-C5. 
+
+If you want to install or restore the released WREN C5 Home firmware, use the factory binary and USB flashing procedure. [WREN C5 Home firmware guide](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board)
 
 [Install board support](#install-esp32-board-support) · [Connect and select the board](#connect-and-select-the-board) · [Verify and upload](#verify-and-upload-a-sketch) · [Troubleshooting](#troubleshooting)
 
