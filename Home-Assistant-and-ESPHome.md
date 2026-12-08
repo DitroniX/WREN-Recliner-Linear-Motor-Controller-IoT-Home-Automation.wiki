@@ -21,6 +21,8 @@ WREN C5 Home supports over-the-air (OTA) updates from firmware **1.2612.2** on h
 | Running OTA-enabled WREN C5 Home firmware and connected to Home Assistant | Open **Settings → Devices & services → ESPHome**, then open your WREN device. Under **WREN C5 Home Firmware**, select **Update** when a release is available and the motors are stopped. Wait for the board to restart and reconnect, then check the reported firmware version. |
 | Running firmware **1.2612.1**, blank, or needing USB recovery | Use the factory binary that matches the board hardware. For **1.2611.105**, the **1.2612.2** factory image enables future OTA updates. [Download the 1.2612.2 factory binary](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/raw/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board/WREN-C5-Home-fw-1.2612.2-hw-1.2611.105-factory.bin) · [USB flashing instructions](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board#before-you-flash) |
 
+[OTA firmware release history](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/OTA)
+
 ### Find the firmware update
 
 On the WREN device page, scroll to **Configuration** and open **WREN C5 Home Firmware**. The board in this screenshot is already up to date.
