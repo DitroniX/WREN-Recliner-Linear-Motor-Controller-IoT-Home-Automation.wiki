@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="276" viewBox="0 0 540 276" role="img" aria-labelledby="title description">
+  <title id="title">Example of a WREN firmware update in Home Assistant</title>
+  <desc id="description">The firmware dialog compares installed and latest versions and offers Skip and Update. The latest version shown is illustrative.</desc>
+  <rect x="1" y="1" width="538" height="274" rx="14" fill="#202328" stroke="#576570"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="24" y="35" fill="#b4c4ce" font-size="14">EXAMPLE · UPDATE AVAILABLE</text>
+    <text x="24" y="68" fill="#fff" font-size="21" font-weight="700">WREN C5 Home Firmware</text>
+    <path d="M24 89h492 M24 190h492" stroke="#56616b"/>
+    <g fill="#f0f3f5" font-size="16">
+      <text x="24" y="125">Installed version</text><text x="516" y="125" text-anchor="end">1.2612.2</text>
+      <text x="24" y="161">Latest version</text><text x="516" y="161" text-anchor="end">1.2612.3 (example)</text>
+    </g>
+    <text x="374" y="235" fill="#a8e6ff" font-size="15" text-anchor="middle">Skip</text>
+    <rect x="415" y="211" width="101" height="40" rx="20" fill="#03a9f4"/>
+    <text x="465.5" y="236" fill="#081c27" font-size="16" font-weight="700" text-anchor="middle">Update</text>
+  </g>
+</svg>
