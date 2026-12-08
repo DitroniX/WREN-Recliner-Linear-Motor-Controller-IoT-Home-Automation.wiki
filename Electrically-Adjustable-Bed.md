@@ -16,13 +16,13 @@ Disconnect mains power and any backup battery before unplugging or reconnecting 
 
 ## Wiring and controls in practice
 
-<img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/adjustable-bed-wiring-examples.jpg" width="820" alt="Three supplied photographs showing a cable join, under-frame wiring and a built-in control panel">
+<img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/adjustable-bed-wiring-examples.jpg" width="100%" alt="Three supplied photographs showing a cable join, under-frame wiring and a built-in control panel">
 
 From left to right, the photos show an inline cable join, a wider view of the under-frame wiring, and a built-in button panel. Use the bed and control-box labels to identify the parts on your own model.
 
 ## Handset and control-box examples
 
-<img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/adjustable-bed-handset-examples.jpg" width="880" alt="From left to right: Arjo Contura 480 eight-pin plug, Arjo Enterprise ACPHNE14-20 controller, Casa eight-button handset, and an eight-pin hospital bed handset">
+<img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/adjustable-bed-handset-examples.jpg" width="100%" alt="From left to right: Arjo Contura 480 eight-pin plug, Arjo Enterprise ACPHNE14-20 controller, Casa eight-button handset, and an eight-pin hospital bed handset">
 
 These examples show different handset and connector designs. Check the exact part number and control box before using a replacement or planning a WREN installation.
 
