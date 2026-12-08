@@ -1,6 +1,8 @@
 # Electric recliner chair connector
 
-The complete WREN C5 Home unit plugs in between the two halves of the existing **5-pin DIN connector** underneath a compatible electric recliner. The chair’s original buttons or wired handset remain connected and work through WREN.
+Keep using the controls you already know. On a compatible electric recliner, the original side buttons and wired handset work as before. WREN C5 Home adds direct Bluetooth control from Android and optional home automation through Home Assistant, including voice control when configured. [WREN C5 Home setup](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Home)
+
+The complete WREN C5 Home unit plugs in between the two halves of the existing **5-pin DIN connector** underneath the chair.
 
 ![Typical Electric Chair Connector](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/Typical%20Electric%20Chair%20Connector.png)
 
