@@ -4,9 +4,11 @@ There are two ways to integrate a WREN C5 board. Use the complete WREN C5 Home f
 
 ## WREN C5 Home firmware
 
+[Bluetooth setup](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Home-Bluetooth) · [Board Wi-Fi setup](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Home-Wi-Fi) · [Firmware updates](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Home-Firmware-Updates)
+
 New WREN C5 boards ship with WREN C5 Home installed. The board keeps its wired controls, supports direct Bluetooth control through the WREN C5 Home Android app, and connects to Home Assistant over Wi-Fi through the ESPHome integration.
 
-1. Connect to the board in the Android app. In **Configuration**, open **Wi-Fi setup for Home Assistant** and connect the board to your network.
+1. Connect to the board in the Android app. In **Configuration**, open **Board Wi-Fi setup** (called **Wi-Fi setup for Home Assistant** in earlier builds) and connect the board to your network.
 2. In Home Assistant, open **Settings → Devices & services**. Under **Discovered**, select **Add** on the WREN C5 card.
 3. Open the WREN device page to find the motor controls, status and diagnostics.
 

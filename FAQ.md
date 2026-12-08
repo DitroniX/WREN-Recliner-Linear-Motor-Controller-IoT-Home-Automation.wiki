@@ -1,5 +1,7 @@
 # Welcome to the **WREN** FAQ
 
+[Bluetooth setup](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Home-Bluetooth) · [Board Wi-Fi setup](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Home-Wi-Fi) · [Firmware updates](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Home-Firmware-Updates)
+
 ![WREN Board](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20-%20Board.png)
 
 [Home app](#wren-c5-home-and-the-android-app) · [Home Assistant](#home-assistant-and-esphome) · [RS485 and DMX](#rs485-and-dmx) · [Hardware and installation](#hardware-and-installation)
@@ -34,7 +36,7 @@ The BLE Demo provides Android and Windows tools for bench testing and board brin
 
 ### How do I add WREN C5 Home to Home Assistant?
 
-In the Android app, open **Configuration → Wi-Fi setup for Home Assistant**, then scan a Wi-Fi QR code or enter the network details manually. In Home Assistant, go to **Settings → Devices & services** and select **Add** on the WREN card under **Discovered**. [Quick-start instructions](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Home#quick-start)
+In the Android app, open **Configuration → Board Wi-Fi setup** (called **Wi-Fi setup for Home Assistant** in earlier builds), then scan a Wi-Fi QR code or enter the network details manually. In Home Assistant, go to **Settings → Devices & services** and select **Add** on the WREN card under **Discovered**. [Quick-start instructions](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Home#quick-start)
 
 ### What does the WREN device show in Home Assistant?
 
