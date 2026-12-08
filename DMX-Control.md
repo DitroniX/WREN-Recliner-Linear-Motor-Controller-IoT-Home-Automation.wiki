@@ -36,4 +36,8 @@ The base channel selects the action. The following channel is reserved for armin
 | Jog, timed travel, presets | Opcodes 0x12, 0x13, 0x14 | Reserved for future design |
 | Identity, telemetry, device name, group setting | Opcodes 0x01–0x06 | Use WREN RS485, Bluetooth or Home Assistant |
 
-[RS485 Control and app setup](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/wiki/RS485-Control) · [DMX512-A specification](https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.11%20-%202024.pdf)
+[RS485 Control and app setup](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/RS485-Control) · [DMX512-A specification](https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.11%20-%202024.pdf)
+
+## Related wiki pages
+
+[WREN C5 Home setup](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Home)

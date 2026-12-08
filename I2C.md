@@ -8,3 +8,7 @@ Address | Device
 - 0x4A | TMP102 Temperature Sensor
 - 0x50 | EEPROM 24C64 (64K (8192x8)
 - 0x58 | EEPROM / Reserved configuration storage
+
+## Related wiki pages
+
+[GPIO pin matrix](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/GPIO-Pin-Matrix) · [TCA6408A GPIO expander](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/TCA6408A-GPIO-Expander) · [Schematic diagrams](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Schematic-Diagrams)

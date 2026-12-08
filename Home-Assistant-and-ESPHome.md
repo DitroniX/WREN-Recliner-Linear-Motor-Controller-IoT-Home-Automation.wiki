@@ -23,3 +23,7 @@ The YAML examples are a starting point for a custom build. The controls and diag
 The graphic below shows the WREN C5 ESPHome integration from the development examples.
 
 ![WREN C5 in ESPHome](https://github.com/DitroniX/Home-Assistant-Dev/blob/main/YAML%20Examples/WREN%20C5/wren-c5-esphome.png)
+
+## Related wiki pages
+
+[Home Assistant questions in the FAQ](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/FAQ#home-assistant-and-esphome)
