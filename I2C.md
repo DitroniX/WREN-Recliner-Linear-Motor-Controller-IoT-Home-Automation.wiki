@@ -1,4 +1,4 @@
-The WREN C5 uses I2C for communication between the ESP32-C5 and several components on the board. The components share two signal lines, SDA for data and SCL for the clock. Each device has an address, so the firmware can select the component it needs to read or configure.
+The WREN C5 uses I2C for communication between the ESP32-C5 and several components on the board. The components share two signal lines, SDA on **GPIO 2** for data and SCL on **GPIO 3** for the clock. Each device has an address, so the firmware can select the component it needs to read or configure.
 
 The GPIO expander gives the controller additional pins, the temperature sensor reports the board temperature, and the EEPROM provides storage that retains data when power is removed. The addresses below identify those components in firmware and help when checking the bus during board bring-up.
 
