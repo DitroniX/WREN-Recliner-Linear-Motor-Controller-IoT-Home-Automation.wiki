@@ -27,9 +27,9 @@ On the WREN device page, scroll to **Configuration** and open **WREN C5 Home Fir
 
 ![Home Assistant Configuration card with WREN C5 Home Firmware at the bottom](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-home-firmware-configuration.png)
 
-When a newer release is available, the dialog shows the installed and latest versions. Select **Update** while the motors are stopped. The version below is illustrative.
+When a newer release is available, the dialog shows the installed and latest versions. Select **Update** while the motors are stopped. This screenshot shows a private update offer on the spare board. The displayed versions are bench test versions.
 
-![Illustrated Home Assistant update dialog showing installed and latest versions and the Update button](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-home-firmware-update-example.svg)
+![Home Assistant spare board screenshot showing Update available, both firmware versions and the Update button](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-home-firmware-update-available.png)
 
 
 ## ESPHome YAML for development
