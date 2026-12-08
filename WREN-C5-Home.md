@@ -1,8 +1,16 @@
 # WREN C5 Home
 
-WREN C5 Home comes preinstalled on new WREN C5 boards. 
+WREN C5 is a compact controller board for compatible low-voltage linear actuators. New boards ship with WREN C5 Home firmware installed. Use the original wired controls, the WREN C5 Home Android app over Bluetooth, or Home Assistant over Wi-Fi.
 
-Use the original wired controls, connect directly over Bluetooth LE from Android, or control the board over Wi-Fi through Home Assistant.
+## Home Assistant integration
+
+Once connected to Wi-Fi, WREN C5 Home appears under **Discovered** in Home Assistant. Add it as an **ESPHome device** to get local motor controls, motion status and board diagnostics. You can use a Home Assistant dashboard in a web browser or the Home Assistant app on Android, iPhone or iPad. [Home Assistant and ESPHome setup](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Home-Assistant-and-ESPHome)
+
+## Board, cable and enclosure
+
+For a compatible recliner, the WREN C5 board fits into the existing control wiring using a cable with a **5-pin DIN plug and socket**. The cable has **six conductors** for the installation: DC positive, DC negative, and four control signals. The board can be fitted in an optional enclosure with cable glands. The complete kit includes the board, cable and enclosure. [Recliner connector and fitting guide](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Electric-Recliner-Chair-Connector)
+
+[WREN C5 board](https://ditronix.net/products/wren-esp32-c5-recliner-linear-motor-controller-iot-home-automation-rs485-dmx) · [5-pin DIN cable](https://ditronix.net/products/wren-cable-din-5-pin-power-recliner-chair-six-wires) · [Optional enclosure](https://ditronix.net/products/enclosure-abs-ip65-bmc-70020-with-glands) · [Complete WREN C5 kit](https://ditronix.net/products/wren-kit-esp32-c5-recliner-linear-motor-controller-iot-home-automation-rs485-dmx)
 
 ![WREN C5 Home overview showing the board, Android controls and example applications](https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Code/WREN%20C5%20Home/Images/WREN%20C5%20Home.png)
 
@@ -11,10 +19,6 @@ Use the original wired controls, connect directly over Bluetooth LE from Android
 1. **Board firmware.** Power up the board. For recovery or a manual update, match the hardware revision to the [firmware download and flashing guide](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board).
 2. **Android.** [Join the Google Play closed test](https://play.google.com/apps/testing/net.ditronix.wrenc5home), then [install WREN C5 Home](https://play.google.com/store/apps/details?id=net.ditronix.wrenc5home). Open the app, select your board and connect over Bluetooth.
 3. **Home Assistant.** In the Android app, open **Configuration → Wi-Fi setup for Home Assistant**. Scan a Wi-Fi QR code or enter the network details. Once the board is online, open **Settings → Devices & services** in Home Assistant and select **Add** on the WREN card under **Discovered**. 
-
-The ESPHome integration exposes the board as a device with motor controls, status and diagnostics. [Home Assistant ESPHome integration](https://www.home-assistant.io/integrations/esphome/)
-
-After setup, use the Home Assistant dashboard in a browser or the Home Assistant app on Android, iPhone or iPad.
 
 ### Android tester QR code
 
