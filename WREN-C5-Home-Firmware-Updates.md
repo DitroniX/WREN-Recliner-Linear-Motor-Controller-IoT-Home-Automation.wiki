@@ -6,7 +6,7 @@
 
 An update to **board firmware** changes the software running on the WREN C5 board. An update to the **Android app** changes the software on your phone. Google Play handles Android app updates separately.
 
-[Update from Home Assistant](#update-from-home-assistant) · [Update from the Android app](#update-from-the-android-app) · [Install over USB](#install-over-usb)
+[Update from Home Assistant](#update-from-home-assistant) · [Update from the Android app](#update-from-the-android-app) · [Update without Home Assistant](#update-without-home-assistant) · [Install over USB](#install-over-usb)
 
 ## Update from Home Assistant
 
@@ -30,7 +30,11 @@ Use a WREN C5 Home Android build and board firmware that support phone-initiated
 | **Verified** | Once the app reads the expected firmware version, it shows a success message and restores **Disconnect**. You can also check the version under **About**. |
 
 ![Five stages of a WREN C5 Home firmware update on Android](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/android-ota-timeline.png)
-The spare-board test also completed with its Home Assistant integration disabled. Here, Bluetooth and board Wi-Fi are connected while the Home Assistant indicator shows disconnected.
+### Update without Home Assistant
+
+With a compatible Android app and board firmware, you can start an update from your phone even when Home Assistant is offline or absent. The phone sends the request over Bluetooth, and the board downloads the update over Wi-Fi. Leave the board connected to a Wi-Fi network with internet access until the update finishes.
+
+The screenshot shows this bench test in progress with Home Assistant disconnected.
 
 ![The Android app shows firmware installation in progress with Home Assistant disconnected](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/android-ota-install-no-home-assistant.png)
 
