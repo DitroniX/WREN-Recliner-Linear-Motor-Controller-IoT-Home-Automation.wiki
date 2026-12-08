@@ -12,6 +12,15 @@ New WREN C5 boards ship with WREN C5 Home installed. The board keeps its wired c
 
 If you need to install or recover the firmware over USB, choose the factory binary for your board revision. [WREN C5 Home quick start](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Home) · [Firmware downloads and flashing guide](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board)
 
+## Firmware update options
+
+WREN C5 Home supports over-the-air (OTA) updates from firmware **1.2612.2** on hardware **1.2611.105**. Once connected to Wi-Fi, the board checks automatically for releases for its hardware revision. Home Assistant shows **Up-to-date** when the installed firmware matches the available release.
+
+| Your board | Update option |
+| --- | --- |
+| Running OTA-enabled WREN C5 Home firmware and connected to Home Assistant | Open **Settings → Devices & services → ESPHome**, then open your WREN device. Under **WREN C5 Home Firmware**, select **Update** when a release is available and the motors are stopped. Wait for the board to restart and reconnect, then check the reported firmware version. |
+| Running firmware **1.2612.1**, blank, or needing USB recovery | Use the factory binary that matches the board hardware. For **1.2611.105**, the **1.2612.2** factory image enables future OTA updates. [Download the 1.2612.2 factory binary](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/raw/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board/WREN-C5-Home-fw-1.2612.2-hw-1.2611.105-factory.bin) · [USB flashing instructions](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board#before-you-flash) |
+
 ## ESPHome YAML for development
 
 Use this route if you want to customise the ESPHome configuration or build and maintain your own firmware. Start with the example YAML, check that the configuration matches your board revision and wiring, and configure your network and API settings. Build and install it with ESPHome Device Builder, then add the resulting ESPHome device in Home Assistant.

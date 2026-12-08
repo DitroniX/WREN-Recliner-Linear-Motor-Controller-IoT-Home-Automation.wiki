@@ -20,6 +20,8 @@ For a compatible recliner, the WREN C5 board fits into the existing control wiri
 2. **Android.** [Join the Google Play closed test](https://play.google.com/apps/testing/net.ditronix.wrenc5home), then [install WREN C5 Home](https://play.google.com/store/apps/details?id=net.ditronix.wrenc5home). Open the app, select your board and connect over Bluetooth.
 3. **Home Assistant.** In the Android app, open **Configuration → Wi-Fi setup for Home Assistant**. Scan a Wi-Fi QR code or enter the network details. Once the board is online, open **Settings → Devices & services** in Home Assistant and select **Add** on the WREN card under **Discovered**. The board checks for firmware updates automatically. To install an available release, open the WREN device and select **Update** under **WREN C5 Home Firmware** while the motors are stopped.
 
+[Home Assistant OTA and USB update options](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Home-Assistant-and-ESPHome#firmware-update-options)
+
 ### Android tester QR code
 
 Scan to open the Google Play closed-test sign-up. Use the Google account on the tester list.

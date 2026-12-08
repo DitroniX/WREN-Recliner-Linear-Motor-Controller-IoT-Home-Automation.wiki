@@ -40,6 +40,10 @@ In the Android app, open **Configuration → Wi-Fi setup for Home Assistant**, t
 
 The ESPHome integration exposes motor controls, board status and diagnostics such as supply voltage, board temperature and the saved RS485 address. Use the Home Assistant dashboard in a browser or the Home Assistant app on Android, iPhone or iPad. [Home Assistant and ESPHome guide](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Home-Assistant-and-ESPHome)
 
+### How do I update WREN C5 Home firmware?
+
+With OTA-enabled firmware and Wi-Fi, the board checks for updates automatically. To install an available release, select **Update** under **WREN C5 Home Firmware** in Home Assistant while the motors are stopped. [Firmware update options](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Home-Assistant-and-ESPHome#firmware-update-options) Boards running **1.2612.1** need one USB flash to enable OTA. [USB flashing instructions](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board#before-you-flash)
+
 ### Do I need to write ESPHome YAML?
 
 WREN C5 Home already has the ESPHome integration built in. Developers can also build custom firmware from the YAML examples and choose which controls and diagnostics to expose. MQTT would be a custom firmware route. [Factory firmware and YAML development routes](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Home-Assistant-and-ESPHome)
