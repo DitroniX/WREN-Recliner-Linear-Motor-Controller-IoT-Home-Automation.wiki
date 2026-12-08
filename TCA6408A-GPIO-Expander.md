@@ -1,25 +1,26 @@
-The TCA6408A GPiO Expander is used to provide additional GPIO Outputs
+# TCA6408A GPIO expander
 
-This is on the I2C bus:
+The WREN C5 uses the TCA6408A to add eight digital pins. The ESP32-C5 communicates with the expander over the board’s internal I2C bus at address `0x21`. The bus uses **GPIO 2 for SDA** and **GPIO 3 for SCL**. [I2C bus](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/I2C)
 
-* 0x21 | TCA6408A GPIO Expander
+The firmware uses six expander pins to send enable and direction signals to the two motor driver channels. The other two serve a test point and the amber test LED.
 
-## Platform IO and Arduino
+## GPIO assignments
 
-Platform IO and Arduino code may use this excellent library from Rob Tillaart
+| Expander pin | Board signal | What it does |
+| --- | --- | --- |
+| P0 | EN_1 | Enables the motor 1 driver channel. |
+| P1 | OUT_1A | Selects the motor 1 open direction. |
+| P2 | OUT_1B | Selects the motor 1 close direction. |
+| P3 | EN_2 | Enables the motor 2 driver channel. |
+| P4 | OUT_2A | Selects the motor 2 open direction. |
+| P5 | OUT_2B | Selects the motor 2 close direction. |
+| P6 | User test point | Brings an expander signal out to a board test point. |
+| P7 | Amber test LED | Drives the onboard amber test LED. |
 
-[https://github.com/RobTillaart/TCA6408A_RT)](https://github.com/RobTillaart/TCA6408A_RT)
+P0 to P7 are pin names on the expander. The ESP32-C5 has its own GPIO assignments for wired-button sensing and motor safety signals. [WREN C5 GPIO pin matrix](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/GPIO-Pin-Matrix)
 
-Code examples may be found in the WREN Code folder:
+## Firmware references
 
-[https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code)
-
-## Home Assistant (Work in Progress)
-
-The code for Home Assistant (ESPHome), may be found here:
-
-[https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code)
-
-Note: As ESPHome does not currently support the TCA6408A natively, an external component is being created - current in development.
-
-
+- [Arduino and PlatformIO code examples](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code)
+- [Rob Tillaart’s TCA6408A Arduino library](https://github.com/RobTillaart/TCA6408A_RT)
+- [WREN C5 Home firmware and ESPHome development setup](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Home-Assistant-and-ESPHome)
