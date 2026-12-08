@@ -1,72 +1,53 @@
-This information relates to PIO (Platform IO), and the Espressif ESP32-C5.
+# PlatformIO for WREN C5
 
-# platformio.ini examples
+Use PlatformIO to build and upload development projects for the WREN ESP32-C5. To install or restore the released WREN C5 Home application, follow the USB flashing instructions for the factory binary. [WREN C5 Home firmware guide](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board)
+
+[Open a project](#open-a-wren-example) · [Project configuration](#project-configuration) · [Build and upload](#build-upload-and-monitor) · [Troubleshooting](#troubleshooting)
+
+## Open a WREN example
+
+1. Install the **PlatformIO IDE** extension in Visual Studio Code.
+2. Download or clone the WREN repository. Open the example folder that contains its own `platformio.ini`, such as **WREN ESP32-C5 Scan I2C Bus**.
+3. Keep the example’s configuration and libraries together. PlatformIO installs the toolchain and dependencies on the first build.
+
+[WREN PlatformIO examples](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/PlatformIO) · [PlatformIO IDE installation](https://docs.platformio.org/en/latest/integration/ide/vscode.html)
+
+## Project configuration
+
+The Basic and I2C scanner examples use the following ESP32-C5 settings. For an existing example, retain its `lib_deps` and any other project-specific options.
 
     [env:esp32c5]
     platform = https://github.com/pioarduino/platform-espressif32/releases/download/stable/platform-espressif32.zip
     board = esp32-c5-devkitc-1
     framework = arduino
-    
-	upload_speed = 921600
-	monitor_speed = 115200
+    upload_speed = 921600
+    monitor_speed = 115200
 
-	; Optional Fixed Com Port. This is useful if you have other COM devices and Auto does not work.
-	; upload_port = COM68
-	; monitor_port = COM68
+    ; Set these only if automatic port selection picks the wrong device.
+    ; upload_port = COM10
+    ; monitor_port = COM10
 
-or
+The upload rate controls flashing speed. The monitor rate must match the sketch’s serial output. Replace the example COM port with the one assigned to your board.
 
-    [env:esp32-c5-devkitc-1]
-    platform = https://github.com/pioarduino/platform-espressif32/releases/download/stable/platform-espressif32.zip
-    board = esp32-c5-devkitc-1
-    framework = arduino
-    
-	upload_speed = 921600
-	monitor_speed = 115200
+## Build, upload and monitor
 
-	; Optional Fixed Com Port. This is useful if you have other COM devices and Auto does not work.
-	; upload_port = COM68
-	; monitor_port = COM68
+1. For the first USB bench test, disconnect the motor loads. Connect a USB data cable to the board’s UART USB-C port.
+2. In **PlatformIO → Project Tasks**, select the project environment and run **Build**. Check the output before running **Upload**, which replaces the application on the board.
+3. Open **Monitor** to read the sketch output. If you started it after the board booted, reset the board to see the startup messages.
 
+## Troubleshooting
 
-# Potential Platform IO Errors when initially configuring the ESP32-C5
+| Symptom | Check |
+| --- | --- |
+| Unknown board ID | Confirm that the active environment uses the platform in the example and `esp32-c5-devkitc-1`. Older ESP32 platforms may lack this target. |
+| Missing SConscript | Check that the selected environment uses the expected Arduino framework. If the package download was interrupted, close VS Code, move the affected package out of PlatformIO’s package directory, then reopen the project and build to reinstall it. |
+| No serial port or port busy | Check the USB data cable and UART connector. Close any other serial monitor and set the port explicitly if auto-detection picks another device. |
+| Upload stalls at Connecting | Check the COM port and try a lower upload speed such as 115200. If needed, hold **BOOT**, tap **RESET**, then release **BOOT** and retry. |
+| Serial text is unreadable | Match `monitor_speed` to the baud rate configured in the sketch. |
 
-## Information below is at the users risk
+## Related guides
 
-These are examples which I used to resolve the errors when initially configuring a project for the ESP32-C5 but cannot guarantee it will resolve your installations.
-
-Once the corrupted packages were removed from the folder, I found it was necessary to reboot the computer, and once PIO was restarted, with the above examples, PIO automatically rebuilt and all worked fine.
-
-The main folder which contained the corrupted PIO packages was:
- C:\Users\\<your_user>\\.platformio\packages
-
-## Unknown Board
-
-Processing esp32-c5-devkitc-1 (platform: espressif32@6.7.0; board: esp32-c5-devkitc-1; framework: arduino)
------------------------------------------------------------------------------
-UnknownBoard: Unknown board ID 'esp32-c5-devkitc-1'
-
-### Clear Corrupted Packages
- - Delete the folder(s) that start like:
-   **C:\Users\\<your_user>\\.platformio\packages\framework-arduinoespressif32**
-   to ensure a clean download of the updated framework.
-
-### Build Again
-- Run the build command in VSCode. 
-- PlatformIO will download the correct framework using the above examples.
-
-
-## Missing SConscript file
-
-Error for the ESP32-C5 occurs because PlatformIO is trying to use an older framework structure or a broken package that does not contain the required build scripts for this new MCU.
-
-### Clear Corrupted Packages
-
- - Delete the folder(s) that start like:
-   **C:\Users\<your_user>\\.platformio\\.packages\framework-arduinoespressif32**
-   to ensure a clean download of the updated framework.
-
-### Build Again
-
- - Run the build command in VSCode.  
- - PlatformIO will download the correct framework and the SConscript error should be resolved.
+- [Arduino IDE](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Arduino-IDE)
+- [COM Serial Port Monitor](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/COM-Serial-Port-Monitor)
+- [WREN C5 GPIO pin matrix](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/GPIO-Pin-Matrix)
+- [Home Assistant and ESPHome](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Home-Assistant-and-ESPHome)
