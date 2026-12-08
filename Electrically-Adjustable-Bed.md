@@ -22,6 +22,10 @@ From left to right, the photos show an inline cable join, a wider view of the un
 
 ## Handset and control-box examples
 
+<img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/adjustable-bed-handset-examples.jpg" width="880" alt="From left to right: Arjo Contura 480 eight-pin plug, Arjo Enterprise ACPHNE14-20 controller, Casa eight-button handset, and an eight-pin hospital bed handset">
+
+These examples show different handset and connector designs. Check the exact part number and control box before using a replacement or planning a WREN installation.
+
 | Casa profiling-bed handset | Functions listed by the supplier |
 | --- | --- |
 | Eight-function | Backrest, knee-break and lower-leg adjustment. |
