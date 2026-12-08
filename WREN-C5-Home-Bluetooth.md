@@ -11,13 +11,13 @@
 
 | Find your board | Confirm the connection |
 | --- | --- |
-| <img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/board-bluetooth-discovery.png" width="325" alt="Find your WREN C5 dialog listing Chair 1 and Chair 2"> | <img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/board-bluetooth-connected.png" width="325" alt="WREN C5 Home connected to Chair 1"> |
+| <img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/board-bluetooth-discovery-cropped.png" width="325" alt="Find your WREN C5 dialog listing Chair 1 and Chair 2"> | <img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/board-bluetooth-connected-cropped.png" width="325" alt="WREN C5 Home connected to Chair 1"> |
 
 ## Reconnect to a board
 
 Under **Configuration**, enable **Auto-connect on open** to reconnect to the remembered board when the app opens. To switch boards, tap **Disconnect**, then **Search** and select the other board.
 
-<img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/board-bluetooth-configuration.png" width="325" alt="Configuration with Auto-connect on open checked">
+<img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/board-bluetooth-configuration-cropped.png" width="325" alt="Configuration with Auto-connect on open checked">
 
 If the board is missing from search, check that it has power and is nearby. If another app is connected to that board, disconnect it and try again.
 
