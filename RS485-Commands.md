@@ -4,6 +4,8 @@ This reference covers the proposed WREN C5 coordinator protocol and the draft DM
 
 [Jump to the RS485 command table](#provisional-wren-rs485-commands) · [Jump to the DMX equivalents](#rs485-and-dmx-command-equivalents)
 
+RS485 port selection and the ALIVE announcement are integrated into WREN C5 Home bench firmware. The setup guide shows ALIVE output from build 1.2612.39. The coordinator opcodes below remain provisional. See the [WREN C5 Home firmware folder](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board) for published binaries, release notes and flashing instructions.
+
 ## Provisional WREN RS485 commands
 
 > Protocol draft. The opcode table describes the proposed coordinator protocol. Linked-chair movement and group control still require implementation and validation.

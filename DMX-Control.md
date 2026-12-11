@@ -6,6 +6,8 @@
 
 The WREN C5 has one physical RS485 interface. The proposed DMX mode uses that interface as a DMX512 receiver at **250,000 baud, 8N2**. A board uses one port mode at a time.
 
+The proposed DMX profile is intended for WREN C5 Home firmware. See the [WREN C5 Home firmware folder](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board) for published binaries, release notes and flashing instructions.
+
 ## Proposed two-channel profile
 
 The base channel selects the action. The following channel is reserved for arming. The proposal requires a fresh arm after Stop, loss of signal or local takeover. The receive-only profile provides no acknowledgement or telemetry.
