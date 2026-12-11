@@ -47,7 +47,7 @@ The upload rate controls flashing speed. The monitor rate must match the sketchâ
 
 ## Related guides
 
-- [Arduino IDE](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Arduino-IDE)
-- [COM Serial Port Monitor](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/COM-Serial-Port-Monitor)
-- [WREN C5 GPIO pin matrix](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/GPIO-Pin-Matrix)
-- [Home Assistant and ESPHome](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Home-Assistant-and-ESPHome)
+- [Arduino IDE](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Arduino-IDE.html)
+- [COM Serial Port Monitor](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/COM-Serial-Port-Monitor.html)
+- [WREN C5 GPIO pin matrix](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/GPIO-Pin-Matrix.html)
+- [Home Assistant and ESPHome](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html)

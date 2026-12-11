@@ -10,4 +10,4 @@
 
 ## Related wiki pages
 
-[GPIO pin matrix](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/GPIO-Pin-Matrix) · [I2C bus](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/I2C) · [DIN wiring](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-DIN-Connections)
+[GPIO pin matrix](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/GPIO-Pin-Matrix.html) · [I2C bus](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/I2C.html) · [DIN wiring](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-DIN-Connections.html)

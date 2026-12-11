@@ -6,6 +6,6 @@ A recliner kit typically includes an actuator, a power supply and a wired handse
 
 ![Typical Recliner Chair Installation and Connections](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/Typical%20Electric%20Chair%20Connector.png)
 
-[WREN DIN connections](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-DIN-Connections)
+[WREN DIN connections](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-DIN-Connections.html)
 
-For examples of how actuators are used in recliners, greenhouse vents and solar-panel frames, see [Linear Motors](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Linear-Motors).
+For examples of how actuators are used in recliners, greenhouse vents and solar-panel frames, see [Linear Motors](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Linear-Motors.html).

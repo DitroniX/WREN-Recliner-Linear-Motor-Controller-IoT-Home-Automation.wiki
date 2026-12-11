@@ -10,7 +10,7 @@ WREN C5 can drive compatible low-voltage DC actuators. Before choosing an actuat
 
 ### Recliner backrest and footrest
 
-A recliner uses linear movement to change the angle of its backrest or raise and lower its footrest. Some chairs use a separate actuator for each movement. [See the recliner kit and connections](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Linear-Motor-Kit).
+A recliner uses linear movement to change the angle of its backrest or raise and lower its footrest. Some chairs use a separate actuator for each movement. [See the recliner kit and connections](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Linear-Motor-Kit.html).
 
 ### Greenhouse roof vent
 
@@ -24,4 +24,4 @@ An actuator can adjust the angle of a hinged panel frame. The illustration shows
 
 ![WREN C5 solar-panel tilting concept with two linear actuators lifting a rigid frame about fixed front hinges](https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Datasheets%20and%20Information/wren-c5-solar-panel-tilting-rounded.svg)
 
-[WREN C5 Home setup](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Home) · [Home Assistant and ESPHome](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Home-Assistant-and-ESPHome)
+[WREN C5 Home setup](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html) · [Home Assistant and ESPHome](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html)

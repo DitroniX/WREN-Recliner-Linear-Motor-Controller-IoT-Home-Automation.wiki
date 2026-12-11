@@ -49,7 +49,7 @@ For a first USB bench test, disconnect the motor loads. Use a USB data cable and
 
 ## Related guides
 
-- [PlatformIO for ESP32-C5](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/PlatformIO-ESP32%E2%80%90C5)
-- [COM Serial Port Monitor](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/COM-Serial-Port-Monitor)
-- [WREN C5 GPIO pin matrix](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/GPIO-Pin-Matrix)
-- [Home Assistant and ESPHome](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Home-Assistant-and-ESPHome)
+- [PlatformIO for ESP32-C5](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/PlatformIO-ESP32%E2%80%90C5.html)
+- [COM Serial Port Monitor](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/COM-Serial-Port-Monitor.html)
+- [WREN C5 GPIO pin matrix](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/GPIO-Pin-Matrix.html)
+- [Home Assistant and ESPHome](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html)

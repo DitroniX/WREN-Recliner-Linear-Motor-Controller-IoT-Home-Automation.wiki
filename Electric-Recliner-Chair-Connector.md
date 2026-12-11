@@ -1,6 +1,6 @@
 # Electric recliner chair connector
 
-Keep using the controls you already know. On a compatible electric recliner, the original side buttons and wired handset work as before. WREN C5 Home adds direct Bluetooth control from Android and optional home automation through Home Assistant, including voice control when configured. [WREN C5 Home setup](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Home)
+Keep using the controls you already know. On a compatible electric recliner, the original side buttons and wired handset work as before. WREN C5 Home adds direct Bluetooth control from Android and optional home automation through Home Assistant, including voice control when configured. [WREN C5 Home setup](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html)
 
 The complete WREN C5 Home unit plugs in between the two halves of the existing **5-pin DIN connector** underneath the chair.
 
@@ -21,4 +21,4 @@ The chair’s power supply feeds low-voltage DC to WREN through the connector. T
 
 To remove WREN, disconnect power again, unplug the unit and reconnect the chair’s original plug and socket.
 
-[WREN DIN wiring and pinout](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-DIN-Connections) · [Linear Motor Kit](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Linear-Motor-Kit) · [WREN C5 Home setup](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Home)
+[WREN DIN wiring and pinout](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-DIN-Connections.html) · [Linear Motor Kit](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Linear-Motor-Kit.html) · [WREN C5 Home setup](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html)

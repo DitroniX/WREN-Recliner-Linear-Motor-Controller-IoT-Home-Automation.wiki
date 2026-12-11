@@ -42,7 +42,7 @@ With the recliners and controllers powered off, locate the screw terminal marked
 | RS-485 A | A → A → A |
 | RS-485 B | B → B → B |
 
-Route the bus as a single run and keep any short branches to a minimum. Where termination is required, check for existing termination and fit it only at the two physical ends of the bus. Check the [WREN schematic diagrams](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Schematic-Diagrams) before deciding how to handle the signal reference or ground for separately powered seats.
+Route the bus as a single run and keep any short branches to a minimum. Where termination is required, check for existing termination and fit it only at the two physical ends of the bus. Check the [WREN schematic diagrams](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Schematic-Diagrams.html) before deciding how to handle the signal reference or ground for separately powered seats.
 
 ## Control a row of home cinema recliners
 
@@ -50,7 +50,7 @@ Fit one WREN C5 per compatible seat. The A and B pair carries communications bet
 
 ![Three home cinema recliners with one WREN C5 controller per seat, linked over RS-485](https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Datasheets%20and%20Information/wren-c5-home-cinema-rounded.svg)
 
-For integration examples, see [Home Assistant and ESPHome](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Home-Assistant-and-ESPHome) and the [WREN FAQ](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/FAQ).
+For integration examples, see [Home Assistant and ESPHome](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html) and the [WREN FAQ](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/FAQ.html).
 
 ## Provisional WREN RS485 commands
 
@@ -88,4 +88,4 @@ For integration examples, see [Home Assistant and ESPHome](https://github.com/Di
 | Jog, timed travel, presets | Opcodes 0x12, 0x13, 0x14 | Reserved for future design |
 | Identity, telemetry, device name, group setting | Opcodes 0x01–0x06 | Use WREN RS485, Bluetooth or Home Assistant |
 
-[DMX Control](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/DMX-Control)
+[DMX Control](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/DMX-Control.html)

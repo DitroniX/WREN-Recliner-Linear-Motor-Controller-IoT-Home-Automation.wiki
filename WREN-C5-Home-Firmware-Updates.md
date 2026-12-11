@@ -1,6 +1,6 @@
 # WREN C5 Home firmware updates
 
-[WREN C5 Home](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Home) · [Bluetooth](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Home-Bluetooth) · [Wi-Fi](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Home-Wi-Fi) · [Home Assistant and ESPHome](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Home-Assistant-and-ESPHome) · [Firmware updates](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Home-Firmware-Updates)
+[WREN C5 Home](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html) · [Bluetooth](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Bluetooth.html) · [Wi-Fi](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Wi-Fi.html) · [Home Assistant and ESPHome](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html) · [Firmware updates](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Firmware-Updates.html)
 
 > **Android preview.** The phone update sequence below was captured on a spare board with a private test build. Check the Android listing before relying on it in the Play version.
 
@@ -15,7 +15,7 @@ An update to **board firmware** changes the software running on the WREN C5 boar
 3. Review the offered version and select **Update**. The board checks for updates automatically and waits for you to start the installation.
 4. Keep the board powered, connected to Wi-Fi and stopped. After it restarts, wait for the device to come back online and check the installed version.
 
-[Home Assistant and ESPHome guide](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Home-Assistant-and-ESPHome)
+[Home Assistant and ESPHome guide](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html)
 
 ## Update from the Android app
 
@@ -40,7 +40,7 @@ The screenshot shows this bench test in progress with Home Assistant disconnecte
 
 If the app cannot verify the new version, the connection button becomes available again after a timeout. Reconnect and check **About** before retrying.
 
-[Board Wi-Fi setup and screenshots](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Home-Wi-Fi)
+[Board Wi-Fi setup and screenshots](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Wi-Fi.html)
 
 ## Install over USB
 

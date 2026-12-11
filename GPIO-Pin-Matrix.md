@@ -2,7 +2,7 @@
 
 ## WREN ESP32-C5 GPIO
 
-The assignments below are for WREN C5 hardware revision **1.2611.105**. RS485 TX and RX are named from the ESP32-C5 side. [I2C bus](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/I2C) · [RS485 control](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/RS485-Control)
+The assignments below are for WREN C5 hardware revision **1.2611.105**. RS485 TX and RX are named from the ESP32-C5 side. [I2C bus](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/I2C.html) · [RS485 control](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/RS485-Control.html)
 
 ![WREN C5 Pin Matrix](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20C5%20Pin%20Matrix.png)
 
@@ -64,7 +64,7 @@ The assignments below are for WREN C5 hardware revision **1.2611.105**. RS485 TX
 
 ### Expander output patterns
 
-These examples show raw board signal patterns. WREN C5 Home maps extend and retract in firmware, and the app can reverse motor direction. [TCA6408A pin functions](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/TCA6408A-GPIO-Expander)
+These examples show raw board signal patterns. WREN C5 Home maps extend and retract in firmware, and the app can reverse motor direction. [TCA6408A pin functions](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/TCA6408A-GPIO-Expander.html)
 
 	// Motor 1
 	EN1      -> output |= (1 << 0);
