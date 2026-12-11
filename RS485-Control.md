@@ -1,5 +1,7 @@
 # RS485 Control
 
+[Jump to the RS485 command table](#provisional-wren-rs485-commands)
+
 The WREN C5 has an RS-485 interface for linking two or more boards on a shared bus. In a home cinema, each compatible recliner can keep its own wired controls, while the WREN boards share a communications link for individual or group control when the firmware supports it.
 
 ## Enable RS485 from the Android app

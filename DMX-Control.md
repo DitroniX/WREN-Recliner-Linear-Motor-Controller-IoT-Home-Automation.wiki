@@ -1,5 +1,7 @@
 # DMX Control
 
+[Jump to the DMX channel and command table](#proposed-two-channel-profile) · [RS485 and DMX command equivalents](#rs485-and-dmx-command-equivalents)
+
 > **Provisional profile.** DMX is reserved for development. The Google Play app shows DMX greyed out in Configuration.
 
 The WREN C5 has one physical RS485 interface. The proposed DMX mode uses that interface as a DMX512 receiver at **250,000 baud, 8N2**. A board uses one port mode at a time.
