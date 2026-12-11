@@ -43,3 +43,5 @@ Scan to open the Google Play closed-test sign-up. Use the Google account on the 
 ## Related wiki pages
 
 [Frequently asked questions](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/FAQ.html) · [Electric recliner chair connector](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Electric-Recliner-Chair-Connector.html)
+
+[DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)

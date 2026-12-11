@@ -14,3 +14,5 @@ The DitroniX WREN C5 ESP32-C5 linear motor controller adds smart control to comp
 
 
 For a paper copy, print the PDF on A4 at actual size.
+
+[DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)

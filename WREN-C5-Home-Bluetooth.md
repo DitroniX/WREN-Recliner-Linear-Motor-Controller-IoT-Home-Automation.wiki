@@ -26,3 +26,5 @@ If the board is missing from search, check that it has power and is nearby. If a
 Use **Configuration** to name the selected board or open **Board Wi-Fi setup**. Direct Bluetooth control and the original wired handset work with board Wi-Fi off. The Wi-Fi and Home Assistant indicators report the selected board’s status.
 
 [WREN C5 Home](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html) · [Bluetooth](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Bluetooth.html) · [Wi-Fi](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Wi-Fi.html) · [Home Assistant and ESPHome](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html) · [Firmware updates](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Firmware-Updates.html)
+
+[DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)

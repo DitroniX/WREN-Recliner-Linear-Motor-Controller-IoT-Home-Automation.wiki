@@ -205,3 +205,5 @@ You will need to research under the chair and find the 5 pin DIN connector (ofte
 No high voltages, or mains, will ever be present on **WREN**, so yes, it would be safe to use the **WREN** without a case. 
 
 Please be mindful though, that you do not short any parts of the SDK PCB, as this may damage the board and it will obviously not be covered under warranty in such cases.
+
+[DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)

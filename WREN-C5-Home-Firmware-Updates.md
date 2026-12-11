@@ -47,3 +47,5 @@ If the app cannot verify the new version, the connection button becomes availabl
 Use the **factory image** for your board's hardware revision when installing from USB. The OTA image is used by the board's update service.
 
 [Board firmware and USB flashing instructions](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board) · [OTA release history](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/OTA)
+
+[DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)

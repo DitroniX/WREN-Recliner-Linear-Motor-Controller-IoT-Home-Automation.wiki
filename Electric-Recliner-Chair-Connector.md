@@ -22,3 +22,5 @@ The chair’s power supply feeds low-voltage DC to WREN through the connector. T
 To remove WREN, disconnect power again, unplug the unit and reconnect the chair’s original plug and socket.
 
 [WREN DIN wiring and pinout](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-DIN-Connections.html) · [Linear Motor Kit](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Linear-Motor-Kit.html) · [WREN C5 Home setup](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html)
+
+[DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)

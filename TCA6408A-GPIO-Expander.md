@@ -24,3 +24,5 @@ P0 to P7 are pin names on the expander. The ESP32-C5 has its own GPIO assignment
 - [Arduino and PlatformIO code examples](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code)
 - [Rob Tillaart’s TCA6408A Arduino library](https://github.com/RobTillaart/TCA6408A_RT)
 - [WREN C5 Home firmware and ESPHome development setup](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html)
+
+[DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)
