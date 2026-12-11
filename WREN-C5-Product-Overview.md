@@ -2,7 +2,7 @@
 
 The DitroniX WREN C5 ESP32-C5 linear motor controller adds smart control to compatible electric recliners, adjustable beds, greenhouse vents and other two-actuator projects.
 
-[Read the illustrated Product Overview](https://ditronix.net/pages/product-overview-wren-c5) · [Download the printable A4 brochure (PDF)](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/raw/refs/heads/main/docs/WREN-C5-Product-Overview.pdf)
+[Read the illustrated Product Overview](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Product-Overview.html) · [Download the printable A4 brochure (PDF)](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/raw/refs/heads/main/docs/WREN-C5-Product-Overview.pdf)
 
 ## Feature highlights
 
