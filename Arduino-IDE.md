@@ -47,6 +47,8 @@ For a first USB bench test, disconnect the motor loads. Use a USB data cable and
 | Upload stalls at Connecting | Check the selected port. If the board uses BOOT and RESET buttons, hold **BOOT**, tap **RESET**, then release **BOOT** and retry. |
 | Serial text is unreadable | Match the monitor baud rate to the sketch. |
 
+[Arduino upload troubleshooting](https://support.arduino.cc/hc/en-us/articles/4403365313810-If-your-sketch-doesn-t-upload)
+
 ## Related guides
 
 - [PlatformIO for ESP32-C5](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/PlatformIO-ESP32%E2%80%90C5.html)
