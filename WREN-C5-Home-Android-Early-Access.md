@@ -4,8 +4,8 @@
 
 ## Compatible linear-actuator projects
 
-- Electric recliners
-- Electric beds
+- [Electric recliners](Electric-Recliner-Chair-Connector)
+- [Electric beds](Electrically-Adjustable-Bed)
 - Vent control
 - Solar panel positioning
 
@@ -18,7 +18,7 @@ Everyone is welcome to request early access. Google Play calls this a closed tes
 - **New to the test?** [Request early access](https://ditronix.net/pages/contact) with the email address you use for Google Play.
 - **Already on the tester list?** [Opt in on Google Play](https://play.google.com/apps/testing/net.ditronix.wrenc5home), then [install WREN C5 Home](https://play.google.com/store/apps/details?id=net.ditronix.wrenc5home) using the same account.
 
-You’ll need Android 13 or later, Bluetooth LE, and a WREN C5 board running Home firmware. [Open the WREN C5 Home setup guide](WREN-C5-Home).
+You’ll need Android 13 or later, Bluetooth LE, and a WREN C5 board running Home firmware. [Open the WREN C5 Home setup guide](WREN-C5-Home) · [Browse all WREN C5 guides](documentation#all-guides).
 
 ## Help us improve it
 
