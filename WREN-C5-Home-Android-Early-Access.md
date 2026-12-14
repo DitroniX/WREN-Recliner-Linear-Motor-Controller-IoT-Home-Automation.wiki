@@ -19,7 +19,10 @@ If Google Play says your account isn’t eligible, [contact DitroniX for access]
 
 ![WREN C5 Home Android testers wanted. A phone showing the recliner controls sits beside the WREN C5 board and an illustrated recliner.](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-landscape-qr.png)
 
-The app runs on Android 13 or later. You can explore the app without a board. To test connected controls, use a Bluetooth LE-capable phone or tablet and a WREN C5 board running Home firmware. [Open the WREN C5 Home setup guide](WREN-C5-Home) · [Browse all WREN C5 guides](documentation#all-guides).
+The app runs on Android 13 or later. You can explore the app without a board. To test connected controls, use a Bluetooth LE-capable phone or tablet and a WREN C5 board running Home firmware.
+
+- [Open the WREN C5 Home setup guide](WREN-C5-Home)
+- [Browse all WREN C5 guides](documentation#all-guides)
 
 ## Help us improve it
 
