@@ -2,13 +2,15 @@
 
 [Back to the wiki home](Home)
 
-## Latest wiki updates
+## Latest updates
+
+- **14 December 2026 · Wiki pages reorganised.** On the Docs site, Wiki Home comes first and the other guides are listed alphabetically. Project updates now have their own page.
 
 - **14 December 2026 · Expanding the Android tester programme for the new WREN C5 Home app.** The app is free and ad-free, and you can try it without a WREN C5 board. [Early-access guide](WREN-C5-Home-Android-Early-Access) · [Download on Google Play](https://play.google.com/store/apps/details?id=net.ditronix.wrenc5home)
 
-- **8 December 2026 · Home Assistant firmware updates.** WREN C5 Home **1.2612.2** adds over-the-air firmware updates. The board checks automatically over Wi-Fi. Select **Update** under **WREN C5 Home Firmware** to install an available release. [Update guide](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html#firmware-update-options) · [Home Assistant update screenshot](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-home-firmware-update-available.png)
-
 ## Repository update history
+
+- **8 December 2026 · Home Assistant firmware updates.** WREN C5 Home **1.2612.2** adds over-the-air firmware updates. The board checks automatically over Wi-Fi. Select **Update** under **WREN C5 Home Firmware** to install an available release. [Update guide](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html#firmware-update-options) · [Home Assistant update screenshot](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-home-firmware-update-available.png)
 
 -   26-12-08 - Submitted **WREN C5 Home for Android 1.2612.4 (build 63)** to Google Play closed testing. About now groups live supply voltage, board temperature and device details. The app and Play listing link to the dedicated DitroniX App Privacy page. The update will reach eligible testers after Play approval. [Try the Android early release](https://play.google.com/apps/testing/net.ditronix.wrenc5home) · [DitroniX App Privacy](https://ditronix.net/pages/app-privacy)
 
