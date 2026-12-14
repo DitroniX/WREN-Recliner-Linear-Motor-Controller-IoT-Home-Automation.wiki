@@ -1,0 +1,17 @@
+# Solar panel control with WREN C5
+
+Explore using WREN C5 and a compatible low-voltage DC linear actuator to adjust the tilt of a hinged solar-panel frame. The controller moves the frame. The panel’s electrical output and charging system are separate.
+
+![Solar panel tilt concept showing a hinged frame and two linear actuators](https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Datasheets%20and%20Information/wren-c5-solar-panel-tilting.png)
+
+## Why explore it?
+
+- Change tilt without manually repositioning the frame each time.
+- Compare how different panel angles perform at your site.
+- Explore scheduled tilt adjustments through a configured Home Assistant setup.
+
+## Where to start
+
+Treat the illustration as a concept for tilt control. Consider the mounting system, travel limits and expected wind loads before choosing an actuator. A frame driven by two actuators needs a suitable design for coordinated movement.
+
+[Linear motors and actuator selection](Linear-Motors) · [Home Assistant and ESPHome](Home-Assistant-and-ESPHome) · [Try WREN C5 Home for Android](WREN-C5-Home-Android-Early-Access)

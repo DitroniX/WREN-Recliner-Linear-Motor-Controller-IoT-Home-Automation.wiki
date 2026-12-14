@@ -6,8 +6,8 @@
 
 - [Electric recliners](Electric-Recliner-Chair-Connector)
 - [Electric beds](Electrically-Adjustable-Bed)
-- Vent control
-- Solar panel positioning
+- [Vent control](Vent-Control)
+- [Solar panel positioning](Solar-Panel-Control)
 
 ![WREN C5 Home Android testers wanted. A phone showing the recliner controls sits beside the WREN C5 board and an illustrated recliner.](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-landscape-qr.png)
 
