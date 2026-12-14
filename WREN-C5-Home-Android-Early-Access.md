@@ -8,7 +8,7 @@ If Google Play says your account isn’t eligible, [contact DitroniX for access]
 
 **Roll up, roll up! Android testers wanted.** WREN C5 Home is free to download and test, with no in-app advertising. You’re welcome to try the app even if you don’t own a WREN C5 board.
 
-![WREN C5 Home Android testers wanted. A phone showing the recliner controls sits beside the WREN C5 board and an illustrated recliner.](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-landscape-qr.png)
+![WREN C5 Home Android testers wanted. A phone showing the recliner controls sits beside the WREN C5 board and an illustrated recliner.](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-landscape-google-play-home-assistant.png)
 
 ## Compatible linear-actuator projects
 
@@ -30,6 +30,6 @@ The app runs on Android 13 or later. You can explore the app without a board. To
 
 Tell us how easy it is to install the app and find your way around. If you have a WREN C5, you can also try connecting to your board and give feedback on the controls and status screen. [Send feedback to DitroniX](https://ditronix.net/pages/contact).
 
-[Download the landscape artwork](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-landscape-qr.png) · [Download the square artwork](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-square-qr.png)
+[Download the landscape artwork](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-landscape-google-play-home-assistant.png) · [Download the square artwork](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-square-qr.png)
 
 **Thank you for trying WREN C5 Home.** Your feedback helps us make the app easier to set up and use.
