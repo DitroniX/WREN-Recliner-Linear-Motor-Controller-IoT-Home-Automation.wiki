@@ -1,5 +1,13 @@
 # Try WREN C5 Home for Android
 
+## [Download WREN C5 Home on Google Play](https://play.google.com/store/apps/details?id=net.ditronix.wrenc5home)
+
+**Everyone is welcome to request early access.** Google Play calls this a closed test because installation requires a Google account on the tester list.
+
+- **New to the test?** [Request early access](https://ditronix.net/pages/contact) with the email address you use for Google Play.
+- **Already on the tester list?** [Join the test on Google Play](https://play.google.com/apps/testing/net.ditronix.wrenc5home), then use the download link above with the same account.
+
+
 **Roll up, roll up! Android testers wanted.** WREN C5 Home is free to download and test, with no in-app advertising. You’re welcome to try the app even if you don’t own a WREN C5 board.
 
 ## Compatible linear-actuator projects
@@ -12,13 +20,6 @@
 - [Solar panel positioning](Solar-Panel-Control)
 
 ![WREN C5 Home Android testers wanted. A phone showing the recliner controls sits beside the WREN C5 board and an illustrated recliner.](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-landscape-qr.png)
-
-## Request access and download
-
-**Everyone is welcome to request early access.** Google Play calls this a closed test because installation requires a Google account on the tester list.
-
-- **New to the test?** [Request early access](https://ditronix.net/pages/contact) with the email address you use for Google Play.
-- **Already on the tester list?** [Opt in on Google Play](https://play.google.com/apps/testing/net.ditronix.wrenc5home), then [install WREN C5 Home](https://play.google.com/store/apps/details?id=net.ditronix.wrenc5home) using the same account.
 
 The app runs on Android 13 or later. You can explore the app without a board. To test connected controls, use a Bluetooth LE-capable phone or tablet and a WREN C5 board running Home firmware. [Open the WREN C5 Home setup guide](WREN-C5-Home) · [Browse all WREN C5 guides](documentation#all-guides).
 
