@@ -14,7 +14,7 @@ New boards ship with WREN C5 Home firmware. It supports the wired controls, dire
 
 ### Where do I get the Android app?
 
-Join the Google Play closed test using an eligible Google account, then open the store listing to install WREN C5 Home on a compatible Android phone or tablet. [Join the closed test](https://play.google.com/apps/testing/net.ditronix.wrenc5home) · [Open Google Play](https://play.google.com/store/apps/details?id=net.ditronix.wrenc5home)
+Anyone with a compatible Android phone or tablet is welcome to request early access. [See how to request access, opt in and install](https://docs.ditronix.net/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home#android-early-access).
 
 ### Do I need Wi-Fi to use the app or the wired handset?
 

@@ -6,7 +6,7 @@ The WREN C5 has an RS-485 interface for linking two or more boards on a shared b
 
 ## Enable RS485 from the Android app
 
-Use the **WREN C5 Home** app from Google Play with a board running WREN C5 Home firmware. [Join the closed test](https://play.google.com/apps/testing/net.ditronix.wrenc5home) · [Open the app in Google Play](https://play.google.com/store/apps/details?id=net.ditronix.wrenc5home)
+Use the **WREN C5 Home** app from Google Play with a board running WREN C5 Home firmware. [Try the Android early release](https://docs.ditronix.net/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home#android-early-access) · [Open the app in Google Play](https://play.google.com/store/apps/details?id=net.ditronix.wrenc5home)
 
 1. Connect to one board over Bluetooth and open **Configuration**.
 2. Enter an unused decimal RS485 address from **2 to 126**, then tap **Save**. Set a different address on each board before joining a shared bus.
