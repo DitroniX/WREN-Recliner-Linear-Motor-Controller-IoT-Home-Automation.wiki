@@ -27,3 +27,5 @@ The app runs on Android 13 or later. You can explore the app without a board. To
 Tell us how easy it is to install the app and find your way around. If you have a WREN C5, you can also try connecting to your board and give feedback on the controls and status screen. [Send feedback to DitroniX](https://ditronix.net/pages/contact).
 
 [Download the landscape artwork](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-landscape-qr.png) · [Download the square artwork](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-square-qr.png)
+
+**Thank you for trying WREN C5 Home.** Your feedback helps us make the app easier to set up and use.
