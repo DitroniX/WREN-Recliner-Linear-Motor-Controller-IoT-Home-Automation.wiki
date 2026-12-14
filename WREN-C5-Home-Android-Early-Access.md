@@ -1,6 +1,6 @@
 # Try WREN C5 Home for Android
 
-**Roll up, roll up! Android testers wanted.** If you have a WREN C5 controller, give WREN C5 Home a spin. Connect over Bluetooth to try the recliner controls, check your board’s status and tell us how you get on.
+**Roll up, roll up! Android testers wanted.** WREN C5 Home is free to download and test, with no in-app advertising. You’re welcome to try the app even if you don’t own a WREN C5 board.
 
 ## Compatible linear-actuator projects
 
@@ -9,7 +9,7 @@
 - Vent control
 - Solar panel positioning
 
-![WREN C5 Home Android testers wanted. A phone showing the recliner controls sits beside the WREN C5 board and an illustrated recliner.](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-landscape.png)
+![WREN C5 Home Android testers wanted. A phone showing the recliner controls sits beside the WREN C5 board and an illustrated recliner.](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-landscape-qr.png)
 
 ## Request access and download
 
@@ -18,10 +18,10 @@ Everyone is welcome to request early access. Google Play calls this a closed tes
 - **New to the test?** [Request early access](https://ditronix.net/pages/contact) with the email address you use for Google Play.
 - **Already on the tester list?** [Opt in on Google Play](https://play.google.com/apps/testing/net.ditronix.wrenc5home), then [install WREN C5 Home](https://play.google.com/store/apps/details?id=net.ditronix.wrenc5home) using the same account.
 
-You’ll need Android 13 or later, Bluetooth LE, and a WREN C5 board running Home firmware. [Open the WREN C5 Home setup guide](WREN-C5-Home) · [Browse all WREN C5 guides](documentation#all-guides).
+The app runs on Android 13 or later. You can explore the app without a board. To test connected controls, use a Bluetooth LE-capable phone or tablet and a WREN C5 board running Home firmware. [Open the WREN C5 Home setup guide](WREN-C5-Home) · [Browse all WREN C5 guides](documentation#all-guides).
 
 ## Help us improve it
 
-Try finding and connecting to your board, then tell us how easy the controls and status screen are to use. [Send feedback to DitroniX](https://ditronix.net/pages/contact).
+Tell us how easy it is to install the app and find your way around. If you have a WREN C5, you can also try connecting to your board and give feedback on the controls and status screen. [Send feedback to DitroniX](https://ditronix.net/pages/contact).
 
-[Download the landscape artwork](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-landscape.png) · [Download the square artwork](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-square.png)
+[Download the landscape artwork](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-landscape-qr.png) · [Download the square artwork](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-square-qr.png)
