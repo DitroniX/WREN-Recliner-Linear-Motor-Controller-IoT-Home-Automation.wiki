@@ -13,7 +13,7 @@
 
 ## Request access and download
 
-Everyone is welcome to request early access. Google Play calls this a closed test because installation requires a Google account on the tester list.
+**Everyone is welcome to request early access.** Google Play calls this a closed test because installation requires a Google account on the tester list.
 
 - **New to the test?** [Request early access](https://ditronix.net/pages/contact) with the email address you use for Google Play.
 - **Already on the tester list?** [Opt in on Google Play](https://play.google.com/apps/testing/net.ditronix.wrenc5home), then [install WREN C5 Home](https://play.google.com/store/apps/details?id=net.ditronix.wrenc5home) using the same account.
