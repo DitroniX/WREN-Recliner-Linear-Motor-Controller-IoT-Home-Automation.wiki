@@ -30,6 +30,8 @@ For a compatible recliner, the WREN C5 board fits into the existing control wiri
 
 ### Android early access
 
+[Android tester invitation and artwork](WREN-C5-Home-Android-Early-Access)
+
 Anyone is welcome to request early access. Google Play calls this release a closed test because it uses a tester list. [Request access](https://ditronix.net/pages/contact) with the email address you use for Google Play. Once it is added, [opt in to the test](https://play.google.com/apps/testing/net.ditronix.wrenc5home) and [install WREN C5 Home](https://play.google.com/store/apps/details?id=net.ditronix.wrenc5home) with the same account.
 
 Already on the tester list? Scan the QR code to opt in.
