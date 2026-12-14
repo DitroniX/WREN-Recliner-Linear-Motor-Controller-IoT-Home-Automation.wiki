@@ -10,6 +10,10 @@ Explore using WREN C5 and a compatible low-voltage DC linear actuator to open an
 - Explore opening the vent in response to temperature using a sensor and a configured Home Assistant setup.
 - Keep manual control available while trying a schedule or a temperature-based rule.
 
+## The Android app
+
+<figure><img src="https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/docs/brochure/wren-c5-home-device-selection.png" width="250" loading="lazy" alt="WREN C5 Home Bluetooth device selection screen"><figcaption>Find and select your controller in the WREN C5 Home Android app.</figcaption></figure>
+
 ## Where to start
 
 Consider how far the vent needs to travel, how freely it moves, and what should happen if power or the network is lost. Use the illustration as a project concept when comparing compatible actuators and control options.
