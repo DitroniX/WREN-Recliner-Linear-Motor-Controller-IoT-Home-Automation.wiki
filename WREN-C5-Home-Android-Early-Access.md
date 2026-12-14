@@ -2,11 +2,9 @@
 
 ## [Download WREN C5 Home on Google Play](https://play.google.com/store/apps/details?id=net.ditronix.wrenc5home)
 
-**Everyone is welcome to request early access.** Google Play calls this a closed test because installation requires a Google account on the tester list.
+**Everyone is welcome to request early access.** If Google Play prompts you to join the test, [opt in on Google Play](https://play.google.com/apps/testing/net.ditronix.wrenc5home) using the same Google account you use to install apps.
 
-- **New to the test?** [Request early access](https://ditronix.net/pages/contact) with the email address you use for Google Play.
-- **Already on the tester list?** [Join the test on Google Play](https://play.google.com/apps/testing/net.ditronix.wrenc5home), then use the download link above with the same account.
-
+If Google Play says your account isn’t eligible, [contact DitroniX for access](https://ditronix.net/pages/contact).
 
 **Roll up, roll up! Android testers wanted.** WREN C5 Home is free to download and test, with no in-app advertising. You’re welcome to try the app even if you don’t own a WREN C5 board.
 
