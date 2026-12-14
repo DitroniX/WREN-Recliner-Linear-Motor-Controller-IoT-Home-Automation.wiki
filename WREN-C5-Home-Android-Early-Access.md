@@ -4,7 +4,7 @@
 
 ## Compatible linear-actuator projects
 
-[WREN C5 product brochure](./) · <a href="WREN-C5-Product-Overview.pdf" target="_blank" rel="noopener">Download the A4 brochure</a>
+[WREN C5 product brochure](https://docs.ditronix.net/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/) · <a href="https://docs.ditronix.net/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Product-Overview.pdf" target="_blank" rel="noopener">Download the A4 brochure</a>
 
 - [Electric recliners](Electric-Recliner-Chair-Connector)
 - [Electric beds](Electrically-Adjustable-Bed)
