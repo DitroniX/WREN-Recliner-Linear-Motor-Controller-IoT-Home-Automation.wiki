@@ -19,6 +19,8 @@ If Google Play says your account isn’t eligible, [contact DitroniX for access]
 - [Vent control](Vent-Control)
 - [Solar panel positioning](Solar-Panel-Control)
 
+## Android requirements
+
 The app runs on Android 13 or later. You can explore the app without a board. To test connected controls, use a Bluetooth LE-capable phone or tablet and a WREN C5 board running Home firmware.
 
 - [Open the WREN C5 Home setup guide](WREN-C5-Home)
