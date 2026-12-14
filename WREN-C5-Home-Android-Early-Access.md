@@ -2,6 +2,8 @@
 
 **Roll up, roll up! Android testers wanted.** If you have a WREN C5 controller, give WREN C5 Home a spin. Connect over Bluetooth to try the recliner controls, check your board’s status and tell us how you get on.
 
+WREN C5 gives you several ways to control compatible recliners and other linear-actuator projects. Use a wired handset, control movement from Android over Bluetooth, or connect the board to Home Assistant over Wi-Fi. The app also shows board status so you can see what your controller is doing.
+
 ![WREN C5 Home Android testers wanted. A phone showing the recliner controls sits beside the WREN C5 board and an illustrated recliner.](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-landscape.png)
 
 ## Request access and download
