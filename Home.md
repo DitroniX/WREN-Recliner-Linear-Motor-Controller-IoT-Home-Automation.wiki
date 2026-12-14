@@ -6,7 +6,11 @@ Start with [WREN C5 Home](https://ditronix.github.io/WREN-Recliner-Linear-Motor-
 
 ## Updates
 
+- **14 December 2026 · Expanding the Android tester programme for the new WREN C5 Home app.** The app is free and ad-free, and you can try it without a WREN C5 board. [Early-access guide](WREN-C5-Home-Android-Early-Access) · [Download on Google Play](https://play.google.com/store/apps/details?id=net.ditronix.wrenc5home)
+
 - **8 December 2026 · Home Assistant firmware updates.** WREN C5 Home **1.2612.2** adds over-the-air firmware updates. The board checks automatically over Wi-Fi. Select **Update** under **WREN C5 Home Firmware** to install an available release. [Update guide](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html#firmware-update-options) · [Home Assistant update screenshot](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-home-firmware-update-available.png)
+
+[![Android testers wanted for WREN C5 Home. Scan the QR code to download on Google Play.](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-strip.png)](WREN-C5-Home-Android-Early-Access)
 
 ## Find a guide
 
