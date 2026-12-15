@@ -21,6 +21,39 @@ WREN C5 Home firmware runs on the ESP32-C5 controller board. It manages compatib
 - **Device name.** Connect to the board in WREN C5 Home for Android. Open **Configuration**, enter a **Device name** such as Chair 1, then select **Update device name** and wait for **Name Saved**. Open **About** to check the device name, Bluetooth address, Wi-Fi IP and version information.
 - **RS485 address.** This is a separate setting. Give each board on the same bus its own address. The bench firmware's ALIVE message reports the short board ID and saved address alongside the Bluetooth and Wi-Fi MAC addresses.
 
+## DMX
+
+DMX512 is a proposed mode for the same physical port used by RS485. The draft reserves two channels per chair, one for movement commands and one for arming. DMX remains greyed out in the current Android app. See the [DMX Control guide](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/DMX-Control.html) for the draft profile, channel values and RS485 comparison.
+
+## Add the board to Home Assistant without YAML
+
+1. Connect to WREN in the Android app over Bluetooth and open **Configuration → Board Wi-Fi setup**. Scan a Wi-Fi QR code or enter the network details.
+2. Once the board has a Wi-Fi IP address, open **Settings → Devices & services** in Home Assistant. Find WREN under **Discovered** and select **Add** on its ESPHome card. If discovery does not find it, use **Add integration → ESPHome** and enter the board IP.
+3. Open the device page to check the board name and see available motor controls, motion status and diagnostics such as supply voltage and board temperature.
+
+The factory firmware already contains the ESPHome integration. Setup requires no YAML, compilation or reflashing. See the [Home Assistant and ESPHome guide](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html).
+
+## View board status in a browser
+
+On firmware with the read-only dashboard, connect the board to Wi-Fi and find its IP address under **About** in the Android app. From a browser on the same reachable network, open **http://BOARD-IP/** using that address. The page displays board status for diagnostics. Use the handset, Android app or Home Assistant for motion control.
+
+## Button presses and functions
+
+| Control | Behaviour |
+| --- | --- |
+| Wired handset or chair direction button | Hold for movement and release to stop. The original wired controls work without the app or Wi-Fi and take priority over app control. |
+| Android movement button | Hold to move and release to stop. **Stop app movement** stops remote movement. |
+| Onboard PROGRAM button | Use for USB bootloader entry when required by the flashing procedure. See the firmware folder for the board-specific sequence. |
+
+## LED functions
+
+| LED | Function |
+| --- | --- |
+| Blue status LED | Firmware-driven board status indicator on ESP32-C5 GPIO 27. |
+| Amber test LED | Test indicator driven by the TCA6408A GPIO expander on P7. |
+
+See the [GPIO pin matrix](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/GPIO-Pin-Matrix.html) and [GPIO expander guide](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/TCA6408A-GPIO-Expander.html) for signal assignments.
+
 ## Flash from a binary over USB
 
 1. Check the hardware revision and select the matching **factory binary** in the [board firmware folder](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board). Record any settings you may need to restore and compare the file against the published SHA-256 checksum.
