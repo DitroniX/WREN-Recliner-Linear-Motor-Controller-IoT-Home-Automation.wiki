@@ -1,5 +1,7 @@
 # WREN C5 with Home Assistant and ESPHome
 
+For a walkthrough with the factory firmware, see [WREN C5 Home Assistant](WREN-C5-Home-Assistant). It shows automatic discovery, an example device page and the firmware update control.
+
 There are two ways to integrate a WREN C5 board. Use the complete WREN C5 Home firmware for a ready-to-use setup, or build your own firmware from the ESPHome YAML examples.
 
 ## WREN C5 Home firmware

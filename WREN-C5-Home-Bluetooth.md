@@ -1,5 +1,12 @@
 # WREN C5 Home – Bluetooth
 
+## Board status, safety and Home Assistant
+
+- Match the short board ID when several boards have similar names. In **About**, check the board name, Bluetooth address, firmware version and Wi-Fi IP.
+- The blue LED shows one short flash per second without a Bluetooth client and two short flashes per second when connected. Two longer flashes indicate a successful Wi-Fi join on firmware that supports that indication. [Board buttons, LED meanings and fault acknowledgement](WREN-C5-Firmware)
+- After a fault, stop motion and correct the cause before acknowledging it. The physical button is **PROGRAM (PGM / S1)**. Firmware clears its latch only when the safety signal has cleared and the board is stopped. [Safety and interlock details](WREN-C5-Firmware#what-clears-the-safety-interlock)
+- Use **Configuration → Board Wi-Fi setup** to connect the board for its read-only browser dashboard, Home Assistant discovery and OTA updates. [Home Assistant device setup](WREN-C5-Home-Assistant) · [Firmware updates](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Firmware-Updates.html)
+
 [WREN C5 Home](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html) · [Bluetooth](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Bluetooth.html) · [Wi-Fi](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Wi-Fi.html) · [Home Assistant and ESPHome](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html) · [Firmware updates](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Firmware-Updates.html)
 
 ## Connect to your board
