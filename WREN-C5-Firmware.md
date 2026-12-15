@@ -50,6 +50,16 @@ On firmware with the read-only dashboard, connect the board to Wi-Fi and find it
 | **PROGRAM (PGM / S1)** | The onboard programming button on GPIO 28. Use it for bootloader entry as described in the USB flashing guide. In normal operation it is also the button for acknowledging a cleared safety fault. |
 | **RESET (RST / S2)** | The other onboard button. It restarts the ESP32-C5. For USB bootloader entry, follow the flashing guide for the PROGRAM and RESET sequence. |
 
+### What can trigger a fault latch?
+
+The firmware latches a motor-drive fault whenever the hardware safety flag (**SFLAG**) goes high. Even a brief pulse can set the latch and stop the motors.
+
+- **Motor-drive direction and enable disagree.** The hardware asserts SFLAG if a motor direction is active while driver-enable feedback is low.
+- **A motor driver trips during movement.** Overcurrent or overtemperature protection can pull its enable feedback low while a direction is still active, which can assert SFLAG.
+- **A brief transition can also trip it.** If a direction signal becomes active before enable feedback is present, the hardware can flag that mismatch. SFLAG alone does not identify the underlying cause.
+
+Low or high supply voltage detected by the firmware and a GPIO expander communication fault also inhibit movement. They are reported separately and do not, by themselves, set the retained SFLAG latch. Check the board status before trying to acknowledge a fault.
+
 ### What clears the safety interlock?
 
 First identify and correct the cause of the trip. Keep the actuators stopped, release all wired movement buttons, and stop any app movement. Once the hardware safety signal has cleared, hold **PROGRAM (PGM / S1)** for about **one second**, then release it. Firmware that supports fault acknowledgement from the paired Android app applies the same checks.
