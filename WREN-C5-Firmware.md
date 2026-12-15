@@ -15,6 +15,12 @@ WREN C5 Home firmware runs on the ESP32-C5 controller board. It manages compatib
 | Safety and fault reporting | The board has an independent hardware lockout circuit that can inhibit operation and signal the ESP32-C5. Firmware reports board status and faults through supported interfaces. See [Bench safety circuit testing](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Bench-Safety-Circuit-Testing.html). |
 | Firmware updates | Supports USB installation from a factory image and, on OTA-enabled builds, updates over Wi-Fi. |
 
+## Device IDs and names
+
+- **Board ID.** The short ID is derived from the Bluetooth MAC address. For example, a Bluetooth address ending in C2:01:26 gives the board ID C20126. Use the ID or Bluetooth address to distinguish boards with similar names.
+- **Device name.** Connect to the board in WREN C5 Home for Android. Open **Configuration**, enter a **Device name** such as Chair 1, then select **Update device name** and wait for **Name Saved**. Open **About** to check the device name, Bluetooth address, Wi-Fi IP and version information.
+- **RS485 address.** This is a separate setting. Give each board on the same bus its own address. The bench firmware's ALIVE message reports the short board ID and saved address alongside the Bluetooth and Wi-Fi MAC addresses.
+
 ## Flash from a binary over USB
 
 1. Check the hardware revision and select the matching **factory binary** in the [board firmware folder](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board). Record any settings you may need to restore and compare the file against the published SHA-256 checksum.
