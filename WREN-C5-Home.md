@@ -52,6 +52,8 @@ Already on the tester list? Scan the QR code to opt in.
 
 ## Related wiki pages
 
+[WREN Wiki home](Home) · [Home Assistant setup](WREN-C5-Home-Assistant)
+
 [Frequently asked questions](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/FAQ.html) · [Electric recliner chair connector](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Electric-Recliner-Chair-Connector.html)
 
 [DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)

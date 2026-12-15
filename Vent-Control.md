@@ -19,3 +19,7 @@ Explore using WREN C5 and a compatible low-voltage DC linear actuator to open an
 Consider how far the vent needs to travel, how freely it moves, and what should happen if power or the network is lost. Use the illustration as a project concept when comparing compatible actuators and control options.
 
 [Linear motors and actuator selection](Linear-Motors) · [Home Assistant and ESPHome](Home-Assistant-and-ESPHome) · [Try WREN C5 Home for Android](WREN-C5-Home-Android-Early-Access)
+
+## Related guides
+
+[WREN C5 Home setup](WREN-C5-Home) · [Home Assistant setup](WREN-C5-Home-Assistant) · [Bench safety and lockout](Bench-Safety-Circuit-Testing)

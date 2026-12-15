@@ -4,4 +4,6 @@ These are typical [Electric Recliner Chair](https://ditronix.github.io/WREN-Recl
 
 ## Related wiki pages
 
+[WREN C5 Home setup](WREN-C5-Home) · [Firmware functions and safety](WREN-C5-Firmware) · [Board schematics](Schematic-Diagrams)
+
 [Recliner motor kit](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Linear-Motor-Kit.html) · [GPIO pin matrix](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/GPIO-Pin-Matrix.html)

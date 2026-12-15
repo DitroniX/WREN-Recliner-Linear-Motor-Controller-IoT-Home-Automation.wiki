@@ -24,3 +24,7 @@ To remove WREN, disconnect power again, unplug the unit and reconnect the chair�
 [WREN DIN wiring and pinout](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-DIN-Connections.html) · [Linear Motor Kit](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Linear-Motor-Kit.html) · [WREN C5 Home setup](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html)
 
 [DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)
+
+## Related guides
+
+[Bench safety and lockout](Bench-Safety-Circuit-Testing) · [Firmware functions and safety](WREN-C5-Firmware)

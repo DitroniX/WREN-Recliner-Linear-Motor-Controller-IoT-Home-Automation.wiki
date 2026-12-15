@@ -52,6 +52,8 @@ The graphic below shows the WREN C5 ESPHome integration from the development exa
 
 ## Related wiki pages
 
+[Firmware functions and safety](WREN-C5-Firmware)
+
 [Home Assistant questions in the FAQ](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/FAQ.html#home-assistant-and-esphome)
 
 [DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)

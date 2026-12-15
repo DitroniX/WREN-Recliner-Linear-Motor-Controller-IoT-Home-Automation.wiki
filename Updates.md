@@ -36,3 +36,7 @@
 -   19-Oct  - Concept Research & Development
 
 [Back to the wiki home](Home)
+
+## Related guides
+
+[WREN C5 Home setup](WREN-C5-Home) · [Firmware functions and safety](WREN-C5-Firmware) · [USB flashing and OTA updates](WREN-C5-Home-Firmware-Updates)

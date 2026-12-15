@@ -19,3 +19,7 @@ Explore using WREN C5 and a compatible low-voltage DC linear actuator to adjust 
 Treat the illustration as a concept for tilt control. Consider the mounting system, travel limits and expected wind loads before choosing an actuator. A frame driven by two actuators needs a suitable design for coordinated movement.
 
 [Linear motors and actuator selection](Linear-Motors) · [Home Assistant and ESPHome](Home-Assistant-and-ESPHome) · [Try WREN C5 Home for Android](WREN-C5-Home-Android-Early-Access)
+
+## Related guides
+
+[WREN C5 Home setup](WREN-C5-Home) · [Home Assistant setup](WREN-C5-Home-Assistant) · [Bench safety and lockout](Bench-Safety-Circuit-Testing)

@@ -44,6 +44,8 @@ The base channel selects the action. The following channel is reserved for armin
 
 ## Related wiki pages
 
+[Firmware functions and safety](WREN-C5-Firmware) · [RS485 command reference](RS485-Commands)
+
 [WREN C5 Home setup](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html)
 
 [DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)

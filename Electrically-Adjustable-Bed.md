@@ -66,3 +66,7 @@ Start with the bed maker or supplier, then use the separate handset, actuator an
 [WREN DIN wiring reference](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-DIN-Connections.html) · [Electric recliner connector guide](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Electric-Recliner-Chair-Connector.html) · [WREN C5 Home setup](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html)
 
 [DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)
+
+## Related guides
+
+[Linear Motors](Linear-Motors) · [Bench safety and lockout](Bench-Safety-Circuit-Testing)

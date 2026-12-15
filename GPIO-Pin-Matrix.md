@@ -89,4 +89,6 @@ Meaning
 	`0x1B` Both motors OPEN 
 	`0x2D`  Both motors CLOSE 
 
+## Related guides
 
+[WREN C5 Home setup](WREN-C5-Home) · [Firmware functions and safety](WREN-C5-Firmware) · [Board schematics](Schematic-Diagrams) · [Bench safety and lockout](Bench-Safety-Circuit-Testing)

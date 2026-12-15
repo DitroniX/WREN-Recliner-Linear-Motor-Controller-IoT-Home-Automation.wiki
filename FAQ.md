@@ -207,3 +207,7 @@ No high voltages, or mains, will ever be present on **WREN**, so yes, it would b
 Please be mindful though, that you do not short any parts of the SDK PCB, as this may damage the board and it will obviously not be covered under warranty in such cases.
 
 [DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)
+
+## Related guides
+
+[Firmware functions and safety](WREN-C5-Firmware) · [Home Assistant setup](WREN-C5-Home-Assistant)

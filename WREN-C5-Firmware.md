@@ -100,3 +100,7 @@ Use the factory image for initial installation or USB recovery. The app-only OTA
 3. Keep the actuators stopped and the board powered and connected until it restarts. After it reconnects, confirm the installed version. OTA-enabled releases use a rollback-capable bootloader. If the installed firmware predates OTA or USB recovery is needed, follow the factory flashing instructions.
 
 [OTA steps and screenshots](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Firmware-Updates.html) · [OTA releases and manifests](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/OTA)
+
+## Related guides
+
+[Home Assistant setup](WREN-C5-Home-Assistant)

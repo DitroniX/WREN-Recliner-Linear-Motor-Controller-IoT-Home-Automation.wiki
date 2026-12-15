@@ -35,3 +35,7 @@ Tell us how easy it is to install the app and find your way around. If you have 
 [Download the landscape artwork](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-landscape-google-play-home-assistant.png) · [Download the square artwork](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-android-testers-square-qr.png)
 
 **Thank you for trying WREN C5 Home.** Your feedback helps us make the app easier to set up and use.
+
+## Related guides
+
+[USB flashing and OTA updates](WREN-C5-Home-Firmware-Updates)

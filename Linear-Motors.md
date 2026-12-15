@@ -27,3 +27,7 @@ An actuator can adjust the angle of a hinged panel frame. The illustration shows
 [WREN C5 Home setup](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html) · [Home Assistant and ESPHome](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html)
 
 [DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)
+
+## Related guides
+
+[Bench safety and lockout](Bench-Safety-Circuit-Testing) · [Firmware functions and safety](WREN-C5-Firmware)

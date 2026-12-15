@@ -65,3 +65,7 @@ See the [RS485 and DMX comparison](RS485-Commands#rs485-and-dmx-command-equivale
 [DMX Control](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/DMX-Control.html)
 
 [DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)
+
+## Related guides
+
+[Firmware functions and safety](WREN-C5-Firmware) · [Serial monitoring](COM-Serial-Port-Monitor)

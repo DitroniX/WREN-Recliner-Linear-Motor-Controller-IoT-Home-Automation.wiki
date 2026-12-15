@@ -24,3 +24,7 @@ Use the Android app's **About** screen to check the board name and IP if you nee
 For a board already running OTA-enabled firmware, open **WREN C5 Home Firmware** on its Home Assistant device page. If a release is offered, stop the actuators, select **Update**, and keep the board powered and connected to Wi-Fi. After it restarts and reconnects, verify the installed version. The board downloads the update over Wi-Fi.
 
 [Complete firmware update guide and USB recovery](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Firmware-Updates.html#update-from-home-assistant) · [WREN firmware functions and downloads](WREN-C5-Firmware)
+
+## Related guides
+
+[WREN C5 Home setup](WREN-C5-Home) · [ESPHome integration and development](Home-Assistant-and-ESPHome)
