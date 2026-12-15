@@ -39,7 +39,7 @@ The factory firmware already contains the ESPHome integration. Setup requires no
 
 ## View board status in a browser
 
-On firmware with the read-only dashboard, connect the board to Wi-Fi and find its IP address under **About** in the Android app. From a browser on the same reachable network, open **http://BOARD-IP/** using that address. The page displays board status for diagnostics. Use the handset, Android app or Home Assistant for motion control.
+On firmware with the read-only dashboard, connect the board to Wi-Fi and find its IP address under **About** in the Android app. From a browser on the same reachable network, open `http://BOARD-IP/` using that address. The page displays board status for diagnostics. Use the handset, Android app or Home Assistant for motion control.
 
 ## Buttons and fault acknowledgement
 

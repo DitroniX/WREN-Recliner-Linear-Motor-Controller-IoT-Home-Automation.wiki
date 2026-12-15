@@ -26,7 +26,7 @@ If Google Play says your account isn’t eligible, [contact DitroniX for access]
 The app runs on Android 13 or later. You can explore the app without a board. To test connected controls, use a Bluetooth LE-capable phone or tablet and a WREN C5 board running Home firmware.
 
 - [Open the WREN C5 Home setup guide](WREN-C5-Home)
-- [Browse all WREN C5 guides](documentation#all-guides)
+- [Browse all WREN C5 guides](https://docs.ditronix.net/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/documentation#all-guides)
 
 ## Help us improve it
 
