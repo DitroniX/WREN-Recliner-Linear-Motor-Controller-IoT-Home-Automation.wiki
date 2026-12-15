@@ -41,22 +41,38 @@ The factory firmware already contains the ESPHome integration. Setup requires no
 
 On firmware with the read-only dashboard, connect the board to Wi-Fi and find its IP address under **About** in the Android app. From a browser on the same reachable network, open **http://BOARD-IP/** using that address. The page displays board status for diagnostics. Use the handset, Android app or Home Assistant for motion control.
 
-## Button presses and functions
+## Buttons and fault acknowledgement
 
 | Control | Behaviour |
 | --- | --- |
-| Wired handset or chair direction button | Hold for movement and release to stop. The original wired controls work without the app or Wi-Fi and take priority over app control. |
+| Wired handset or chair direction button | Hold to move and release to stop. The wired handset takes priority over app control. |
 | Android movement button | Hold to move and release to stop. **Stop app movement** stops remote movement. |
-| Onboard PROGRAM button | Use for USB bootloader entry when required by the flashing procedure. See the firmware folder for the board-specific sequence. |
+| **PROGRAM (PGM / S1)** | The onboard programming button on GPIO 28. Use it for bootloader entry as described in the USB flashing guide. In normal operation it is also the button for acknowledging a cleared safety fault. |
+| **RESET (RST / S2)** | The other onboard button. It restarts the ESP32-C5. For USB bootloader entry, follow the flashing guide for the PROGRAM and RESET sequence. |
+
+### What clears the safety interlock?
+
+First identify and correct the cause of the trip. Keep the actuators stopped, release all wired movement buttons, and stop any app movement. Once the hardware safety signal has cleared, hold **PROGRAM (PGM / S1)** for about **one second**, then release it. Firmware that supports fault acknowledgement from the paired Android app applies the same checks.
+
+The firmware clears its latched fault only when SFLAG is inactive, the supply and I²C GPIO expander are healthy, no wired buttons are pressed, and the motor outputs are off. An acknowledgement cannot override an active hardware fault. If the fault remains latched or returns, investigate the cause before operating the board again.
 
 ## LED functions
 
-| LED | Function |
-| --- | --- |
-| Blue status LED | Firmware-driven board status indicator on ESP32-C5 GPIO 27. |
-| Amber test LED | Test indicator driven by the TCA6408A GPIO expander on P7. |
+The table applies to board revision **1.2611.105**. The blue flash patterns are confirmed in the WREN C5 Home 1.2612.40 firmware source for this revision.
 
-See the [GPIO pin matrix](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/GPIO-Pin-Matrix.html) and [GPIO expander guide](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/TCA6408A-GPIO-Expander.html) for signal assignments.
+| LED | Colour | Function |
+| --- | --- | --- |
+| **D19** | Blue | Firmware heartbeat on GPIO 27. One short flash per second means no Bluetooth client is connected. Two short flashes per second mean the Bluetooth link is connected. Two longer flashes briefly indicate a successful Wi-Fi connection, then the normal heartbeat resumes. Short flashes are about 100 ms each and long flashes about 300 ms each. |
+| **D21** | Green | 3.3 V supply indicator. |
+| **D22** | Green | USB VBUS supply indicator. |
+| **D9** | Red | Hardware safety flag (SFLAG). Lights when the hardware flag is active. The firmware can retain a fault after the hardware flag goes inactive. |
+| **D1** | Yellow | OUTX hardware circuit indicator. |
+| **D6** | Green | RS485 receive (RX) activity. |
+| **D11** | Red | RS485 transmit (TX) activity. |
+| **D8** | Yellow | RS485 direction/enable (EN) indicator. |
+| **D13** | Amber/yellow | ALERT/test LED driven by GPIO expander P7. |
+
+[GPIO pin matrix](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/GPIO-Pin-Matrix.html) · [Schematic diagrams](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Schematic-Diagrams.html) · [Bench safety circuit testing](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Bench-Safety-Circuit-Testing.html)
 
 ## Flash from a binary over USB
 
