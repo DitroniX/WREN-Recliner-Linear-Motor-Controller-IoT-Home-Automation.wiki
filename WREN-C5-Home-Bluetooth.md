@@ -1,5 +1,7 @@
 # WREN C5 Home – Bluetooth
 
+[Compare the WREN C5 Android apps](WREN-C5-Android-Apps)
+
 ## Board status, safety and Home Assistant
 
 - Match the short board ID when several boards have similar names. In **About**, check the board name, Bluetooth address, firmware version and Wi-Fi IP.

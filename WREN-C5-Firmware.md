@@ -1,5 +1,7 @@
 # WREN C5 Firmware
 
+[WREN C5 beginner’s guide](WREN-C5-Beginners-Guide) · [Compare the Android apps](WREN-C5-Android-Apps)
+
 WREN C5 Home firmware runs on the ESP32-C5 controller board. It manages compatible low-voltage linear actuators, connects the board to local controls and reports its operating status.
 
 [Firmware downloads and checksums](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board) · [WREN code examples](https://ditronix.github.io/code/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Code/) · [Firmware update guide](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Firmware-Updates.html)

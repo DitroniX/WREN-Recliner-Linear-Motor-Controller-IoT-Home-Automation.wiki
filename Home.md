@@ -1,5 +1,7 @@
 # WREN | ESP32-C5 Recliner Linear Motor Controller | IoT Home Automation
 
+[WREN C5 beginner’s guide](WREN-C5-Beginners-Guide) · [Compare the Android apps](WREN-C5-Android-Apps)
+
 Start with [WREN C5 Home](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html) for Android and Home Assistant setup, or see the [BLE Demo and Home feature comparison](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code#ble-demo-and-home-feature-comparison).
 
 [WREN C5 Product Overview and A4 brochure](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Product-Overview)

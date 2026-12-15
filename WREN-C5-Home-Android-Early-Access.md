@@ -1,5 +1,7 @@
 # Try WREN C5 Home for Android
 
+[Compare WREN C5 Home and BLE Demo](WREN-C5-Android-Apps)
+
 For board identification, Bluetooth LED patterns and fault acknowledgement, see the [Android Bluetooth guide](WREN-C5-Home-Bluetooth) and [firmware guide](WREN-C5-Firmware). For setup on your home network, see [WREN C5 Home Assistant](WREN-C5-Home-Assistant).
 
 ## [Download WREN C5 Home on Google Play](https://play.google.com/store/apps/details?id=net.ditronix.wrenc5home)
