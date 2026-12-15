@@ -4,6 +4,8 @@ WREN C5 Home firmware runs on the ESP32-C5 controller board. It manages compatib
 
 [Firmware downloads and checksums](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board) · [WREN code examples](https://ditronix.github.io/code/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Code/) · [Firmware update guide](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Firmware-Updates.html)
 
+![Integration illustration showing the WREN C5 board, Android over Bluetooth LE, Home Assistant over Wi-Fi and ESPHome, and the shared RS485 or proposed DMX512 port](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-integration-diagram.png)
+
 ## Firmware functions
 
 | Function | What it does |
