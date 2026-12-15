@@ -1,5 +1,7 @@
 # WREN C5 Home
 
+[WREN C5 Firmware](WREN-C5-Firmware) · Functions, USB flashing and OTA updates.
+
 WREN C5 is a compact controller board for compatible low-voltage linear actuators. New boards ship with WREN C5 Home firmware installed. Use the original wired controls, the WREN C5 Home Android app over Bluetooth, or Home Assistant over Wi-Fi.
 
 ## Home Assistant integration
