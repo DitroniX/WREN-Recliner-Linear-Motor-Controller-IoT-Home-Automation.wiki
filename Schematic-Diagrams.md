@@ -1,3 +1,15 @@
+<!-- board-diagram:start -->
+## Graphical board overview
+
+[Board devices and interfaces diagram](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Board-Devices-and-Interfaces-Diagram) · [Board devices and functions](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Board-Devices-and-Functions)
+
+<a href="https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/Diagrams/wren-Board-Devices-and-Interfaces-1.2611.105-r2.pdf" target="_blank" rel="noopener noreferrer">Printable PDF — WREN C5 — A3 landscape</a>
+
+<a href="https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Datasheets%20and%20Information/Diagrams/wren-Board-Devices-and-Interfaces-1.2611.105-r2.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Datasheets%20and%20Information/Diagrams/wren-Board-Devices-and-Interfaces-1.2611.105-r2.png" alt="WREN C5 board devices and interfaces diagram" /></a>
+
+Click a diagram to open the full-size image in a new tab. The diagram page also provides vector artwork and the schematic-to-diagram coverage detail.
+<!-- board-diagram:end -->
+
 #### This is the WREN C5 Schematic Diagram
 
 ![WREN C5 Schematic](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20ESP32C5%201.2606.104%20Schematic.png)
@@ -17,3 +29,10 @@
 ## Related board reference
 
 [Board devices and functions](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
+
+
+<!-- reviewed-schematic-pdfs:start -->
+## Reviewed schematic PDF downloads
+
+- [WREN C5 — 1.2611.105](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20ESP32C5%201.2611.105%20Schematic.pdf)
+<!-- reviewed-schematic-pdfs:end -->
