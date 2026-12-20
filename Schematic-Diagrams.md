@@ -13,3 +13,7 @@
 [WREN C5 Home setup](WREN-C5-Home) · [Firmware functions and safety](WREN-C5-Firmware) · [Bench safety and lockout](Bench-Safety-Circuit-Testing)
 
 [GPIO pin matrix](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/GPIO-Pin-Matrix.html) · [I2C bus](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/I2C.html) · [DIN wiring](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-DIN-Connections.html)
+
+## Related board reference
+
+[Board devices and functions](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.

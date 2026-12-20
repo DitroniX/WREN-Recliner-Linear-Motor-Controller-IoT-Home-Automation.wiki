@@ -69,3 +69,7 @@ See the [RS485 and DMX comparison](RS485-Commands#rs485-and-dmx-command-equivale
 ## Related guides
 
 [Firmware functions and safety](WREN-C5-Firmware) · [Serial monitoring](COM-Serial-Port-Monitor)
+
+## Related board reference
+
+[Board devices and functions](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.

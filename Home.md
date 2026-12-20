@@ -73,3 +73,7 @@ Check the actuator voltage, current, stroke and force against the controller and
 ## Related guides
 
 [Firmware functions and safety](WREN-C5-Firmware) · [Home Assistant setup](WREN-C5-Home-Assistant)
+
+## Related board reference
+
+[Board devices and functions](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.

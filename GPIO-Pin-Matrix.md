@@ -92,3 +92,7 @@ Meaning
 ## Related guides
 
 [WREN C5 Home setup](WREN-C5-Home) · [Firmware functions and safety](WREN-C5-Firmware) · [Board schematics](Schematic-Diagrams) · [Bench safety and lockout](Bench-Safety-Circuit-Testing)
+
+## Related board reference
+
+[Board devices and functions](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
