@@ -12,7 +12,9 @@ Open a diagram in a new tab. The browser fits it to the window; click the image 
 
 ## WREN C5 schematic downloads
 
-Choose the revision matching your board. Revision **105** is the latest listed revision. Each revision is available in colour and BK (black) for printing.
+Choose the revision matching your board. Revision **105** is the latest listed revision. Each revision is available in colour and BK (black).
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
 
 | Board revision | Colour PDF | BK PDF |
 | --- | --- | --- |
