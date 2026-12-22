@@ -30,5 +30,3 @@ The colour PDF helps distinguish signals and connections when viewing the schema
 ## Related board reference
 
 [Board devices and functions](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
-
-
