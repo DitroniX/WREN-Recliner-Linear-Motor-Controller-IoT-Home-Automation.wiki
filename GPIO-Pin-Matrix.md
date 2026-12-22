@@ -2,9 +2,9 @@
 
 ## WREN ESP32-C5 GPIO
 
-The assignments below are for WREN C5 hardware revision **1.2611.105**. RS485 TX and RX are named from the ESP32-C5 side. [I2C bus](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/I2C.html) · [RS485 control](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/RS485-Control.html)
+The assignments below are for WREN C5 hardware revision **1.2611.105**. RS485 TX and RX are named from the ESP32-C5 side. [I2C bus](https://ditronix.github.io/projects/wren/I2C) · [RS485 control](https://ditronix.github.io/projects/wren/RS485-Control)
 
-![WREN C5 Pin Matrix](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20C5%20Pin%20Matrix.png)
+![WREN C5 Pin Matrix](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Diagrams/WREN%20C5%20Pin%20Matrix.png)
 
 ### I2C
 
@@ -46,7 +46,7 @@ The assignments below are for WREN C5 hardware revision **1.2611.105**. RS485 TX
 
 ## TCA6408A GPIO Expander
 
-![TCA6408A GPIO Expander Pin Matrix](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20C5%20TCA6408A%20Pin%20Matrix.png)
+![TCA6408A GPIO Expander Pin Matrix](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Diagrams/WREN%20C5%20TCA6408A%20Pin%20Matrix.png)
 
 ### Linear Motor Drivers - Outputs
 
@@ -64,7 +64,7 @@ The assignments below are for WREN C5 hardware revision **1.2611.105**. RS485 TX
 
 ### Expander output patterns
 
-These examples show raw board signal patterns. WREN C5 Home maps extend and retract in firmware, and the app can reverse motor direction. [TCA6408A pin functions](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/TCA6408A-GPIO-Expander.html)
+These examples show raw board signal patterns. WREN C5 Home maps extend and retract in firmware, and the app can reverse motor direction. [TCA6408A pin functions](https://ditronix.github.io/projects/wren/TCA6408A-GPIO-Expander)
 
 	// Motor 1
 	EN1      -> output |= (1 << 0);

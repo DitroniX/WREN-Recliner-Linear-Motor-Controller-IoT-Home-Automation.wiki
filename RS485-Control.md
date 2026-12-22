@@ -6,13 +6,13 @@ The WREN C5 has an RS-485 interface for linking two or more boards on a shared b
 
 ## Enable RS485 from the Android app
 
-Use the **WREN C5 Home** app from Google Play with a board running WREN C5 Home firmware. [Try the Android early release](https://docs.ditronix.net/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home#android-early-access) · [Open the app in Google Play](https://play.google.com/store/apps/details?id=net.ditronix.wrenc5home)
+Use the **WREN C5 Home** app from Google Play with a board running WREN C5 Home firmware. [Try the Android early release](https://docs.ditronix.net/projects/wren/WREN-C5-Home#android-early-access) · [Open the app in Google Play](https://play.google.com/store/apps/details?id=net.ditronix.wrenc5home)
 
 1. Connect to one board over Bluetooth and open **Configuration**.
 2. Enter an unused decimal RS485 address from **2 to 126**, then tap **Save**. Set a different address on each board before joining a shared bus.
 3. In the **Port** row, select **RS485**. Select **Off** to disable the port. New boards start with the port Off.
 
-<img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-port-configuration.png" width="390" alt="WREN C5 Home Configuration with the Port row set to Off, RS485 available, DMX greyed out, and address 3 beside Save">
+<img src="https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/wren-c5-home-port-configuration.png" width="390" alt="WREN C5 Home Configuration with the Port row set to Off, RS485 available, DMX greyed out, and address 3 beside Save">
 
 The capture shows the controls before enabling RS485. The address is saved on the board. On the bench, the RS485 port sent a text `ALIVE` announcement at **9,600 baud, 8N1** when selected. It also announced the new address after an address change while RS485 was active.
 
@@ -44,15 +44,15 @@ With the recliners and controllers powered off, locate the screw terminal marked
 | RS-485 A | A → A → A |
 | RS-485 B | B → B → B |
 
-Route the bus as a single run and keep any short branches to a minimum. Where termination is required, check for existing termination and fit it only at the two physical ends of the bus. Check the [WREN schematic diagrams](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Schematic-Diagrams.html) before deciding how to handle the signal reference or ground for separately powered seats.
+Route the bus as a single run and keep any short branches to a minimum. Where termination is required, check for existing termination and fit it only at the two physical ends of the bus. Check the [WREN schematic diagrams](https://ditronix.github.io/projects/wren/Schematic-Diagrams) before deciding how to handle the signal reference or ground for separately powered seats.
 
 ## Control a row of home cinema recliners
 
 Fit one WREN C5 per compatible seat. The A and B pair carries communications between the controllers. Each WREN still connects to its own recliner. Use compatible firmware and matching communication settings on the bus, with a distinct address or channel for each seat if your control setup uses addressing. Test each seat on its own before trying group control.
 
-![Three home cinema recliners with one WREN C5 controller per seat, linked over RS-485](https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Datasheets%20and%20Information/wren-c5-home-cinema-rounded.svg)
+![Three home cinema recliners with one WREN C5 controller per seat, linked over RS-485](https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/wren-c5-home-cinema-rounded.svg)
 
-For integration examples, see [Home Assistant and ESPHome](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html) and the [WREN FAQ](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/FAQ.html).
+For integration examples, see [Home Assistant and ESPHome](https://ditronix.github.io/projects/wren/Home-Assistant-and-ESPHome) and the [WREN FAQ](https://ditronix.github.io/projects/wren/FAQ.html).
 
 ## Provisional WREN RS485 commands
 
@@ -62,7 +62,7 @@ See [RS485 Commands](RS485-Commands#provisional-wren-rs485-commands) for the dra
 
 See the [RS485 and DMX comparison](RS485-Commands#rs485-and-dmx-command-equivalents) in the command reference.
 
-[DMX Control](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/DMX-Control.html)
+[DMX Control](https://ditronix.github.io/projects/wren/DMX-Control)
 
 [DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)
 

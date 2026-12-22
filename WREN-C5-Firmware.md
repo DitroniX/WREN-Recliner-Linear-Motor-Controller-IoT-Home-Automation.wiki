@@ -4,21 +4,21 @@
 
 WREN C5 Home firmware runs on the ESP32-C5 controller board. It manages compatible low-voltage linear actuators, connects the board to local controls and reports its operating status.
 
-[Firmware downloads and checksums](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board) · [WREN code examples](https://ditronix.github.io/code/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Code/) · [Firmware update guide](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Firmware-Updates.html)
+[Firmware downloads and checksums](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board) · [WREN code examples](https://ditronix.github.io/code/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Code/) · [Firmware update guide](https://ditronix.github.io/projects/wren/WREN-C5-Home-Firmware-Updates)
 
-![Integration illustration showing the WREN C5 board, Android over Bluetooth LE, Home Assistant over Wi-Fi and ESPHome, and the shared RS485 or proposed DMX512 port](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-integration-diagram.png)
+![Integration illustration showing the WREN C5 board, Android over Bluetooth LE, Home Assistant over Wi-Fi and ESPHome, and the shared RS485 or proposed DMX512 port](https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/wren-c5-home-integration-diagram.png)
 
-[Android app and Bluetooth](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Bluetooth.html) · [Wi-Fi setup](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Wi-Fi.html) · [Home Assistant and ESPHome](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html) · [RS485 Control](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/RS485-Control.html) · [DMX Control](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/DMX-Control.html)
+[Android app and Bluetooth](https://ditronix.github.io/projects/wren/WREN-C5-Home-Bluetooth) · [Wi-Fi setup](https://ditronix.github.io/projects/wren/WREN-C5-Home-Wi-Fi) · [Home Assistant and ESPHome](https://ditronix.github.io/projects/wren/Home-Assistant-and-ESPHome) · [RS485 Control](https://ditronix.github.io/projects/wren/RS485-Control) · [DMX Control](https://ditronix.github.io/projects/wren/DMX-Control)
 
 ## Firmware functions
 
 | Function | What it does |
 | --- | --- |
-| Motor control | Processes requests from the original wired handset, the Android app or Home Assistant. Reports motion and board status. See [WREN C5 Home setup](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html). |
-| Bluetooth Low Energy | Connects the Android app directly to the board for motor controls, configuration and diagnostics. The app can also provision the board's Wi-Fi connection. See [Bluetooth setup](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Bluetooth.html). |
-| Wi-Fi and Home Assistant | Connects the board to the local network for ESPHome controls and diagnostics, the read-only browser dashboard on supported firmware, and access to the firmware update feed. See [Wi-Fi setup](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Wi-Fi.html) and [Home Assistant integration](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html). |
-| RS485 | Supported bench firmware lets you select the port mode, set a board address and see an ALIVE announcement. The coordinator commands and linked-chair movement described in the reference are provisional. See [RS485 Control](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/RS485-Control.html) and [RS485 Commands](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/RS485-Commands.html). |
-| Safety and fault reporting | The board has an independent hardware lockout circuit that can inhibit operation and signal the ESP32-C5. Firmware reports board status and faults through supported interfaces. See [Bench safety circuit testing](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Bench-Safety-Circuit-Testing.html). |
+| Motor control | Processes requests from the original wired handset, the Android app or Home Assistant. Reports motion and board status. See [WREN C5 Home setup](https://ditronix.github.io/projects/wren/WREN-C5-Home.html). |
+| Bluetooth Low Energy | Connects the Android app directly to the board for motor controls, configuration and diagnostics. The app can also provision the board's Wi-Fi connection. See [Bluetooth setup](https://ditronix.github.io/projects/wren/WREN-C5-Home-Bluetooth.html). |
+| Wi-Fi and Home Assistant | Connects the board to the local network for ESPHome controls and diagnostics, the read-only browser dashboard on supported firmware, and access to the firmware update feed. See [Wi-Fi setup](https://ditronix.github.io/projects/wren/WREN-C5-Home-Wi-Fi) and [Home Assistant integration](https://ditronix.github.io/projects/wren/Home-Assistant-and-ESPHome.html). |
+| RS485 | Supported bench firmware lets you select the port mode, set a board address and see an ALIVE announcement. The coordinator commands and linked-chair movement described in the reference are provisional. See [RS485 Control](https://ditronix.github.io/projects/wren/RS485-Control) and [RS485 Commands](https://ditronix.github.io/projects/wren/RS485-Commands.html). |
+| Safety and fault reporting | The board has an independent hardware lockout circuit that can inhibit operation and signal the ESP32-C5. Firmware reports board status and faults through supported interfaces. See [Bench safety circuit testing](https://ditronix.github.io/projects/wren/Bench-Safety-Circuit-Testing.html). |
 | Firmware updates | Supports USB installation from a factory image and, on OTA-enabled builds, updates over Wi-Fi. |
 
 ## Device IDs and names
@@ -29,7 +29,7 @@ WREN C5 Home firmware runs on the ESP32-C5 controller board. It manages compatib
 
 ## DMX
 
-DMX512 is a proposed mode for the same physical port used by RS485. The draft reserves two channels per chair, one for movement commands and one for arming. DMX remains greyed out in the current Android app. See the [DMX Control guide](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/DMX-Control.html) for the draft profile, channel values and RS485 comparison.
+DMX512 is a proposed mode for the same physical port used by RS485. The draft reserves two channels per chair, one for movement commands and one for arming. DMX remains greyed out in the current Android app. See the [DMX Control guide](https://ditronix.github.io/projects/wren/DMX-Control) for the draft profile, channel values and RS485 comparison.
 
 ## Add the board to Home Assistant without YAML
 
@@ -37,7 +37,7 @@ DMX512 is a proposed mode for the same physical port used by RS485. The draft re
 2. Once the board has a Wi-Fi IP address, open **Settings → Devices & services** in Home Assistant. Find WREN under **Discovered** and select **Add** on its ESPHome card. If discovery does not find it, use **Add integration → ESPHome** and enter the board IP.
 3. Open the device page to check the board name and see available motor controls, motion status and diagnostics such as supply voltage and board temperature.
 
-The factory firmware already contains the ESPHome integration. Setup requires no YAML, compilation or reflashing. See the [Home Assistant and ESPHome guide](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html).
+The factory firmware already contains the ESPHome integration. Setup requires no YAML, compilation or reflashing. See the [Home Assistant and ESPHome guide](https://ditronix.github.io/projects/wren/Home-Assistant-and-ESPHome.html).
 
 ## View board status in a browser
 
@@ -84,7 +84,7 @@ The table applies to board revision **1.2611.105**. The blue flash patterns are 
 | **D8** | Yellow | RS485 direction/enable (EN) indicator. |
 | **D13** | Amber/yellow | ALERT/test LED driven by GPIO expander P7. |
 
-[GPIO pin matrix](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/GPIO-Pin-Matrix.html) · [Schematic diagrams](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Schematic-Diagrams.html) · [Bench safety circuit testing](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Bench-Safety-Circuit-Testing.html)
+[GPIO pin matrix](https://ditronix.github.io/projects/wren/GPIO-Pin-Matrix) · [Schematic diagrams](https://ditronix.github.io/projects/wren/Schematic-Diagrams) · [Bench safety circuit testing](https://ditronix.github.io/projects/wren/Bench-Safety-Circuit-Testing)
 
 ## Flash from a binary over USB
 
@@ -101,7 +101,7 @@ Use the factory image for initial installation or USB recovery. The app-only OTA
 2. Start the installation from the **WREN C5 Home Firmware** update entity in Home Assistant. A compatible Android app and board build can also start it over Bluetooth. In either case the board downloads the image itself over Wi-Fi.
 3. Keep the actuators stopped and the board powered and connected until it restarts. After it reconnects, confirm the installed version. OTA-enabled releases use a rollback-capable bootloader. If the installed firmware predates OTA or USB recovery is needed, follow the factory flashing instructions.
 
-[OTA steps and screenshots](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Firmware-Updates.html) · [OTA releases and manifests](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/OTA)
+[OTA steps and screenshots](https://ditronix.github.io/projects/wren/WREN-C5-Home-Firmware-Updates) · [OTA releases and manifests](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/OTA)
 
 ## Related guides
 

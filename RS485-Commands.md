@@ -42,7 +42,7 @@ RS485 port selection and the ALIVE announcement are integrated into WREN C5 Home
 | Jog, timed travel, presets | Opcodes 0x12, 0x13, 0x14 | Reserved for future design |
 | Identity, telemetry, device name, group setting | Opcodes 0x01–0x06 | Use WREN RS485, Bluetooth or Home Assistant |
 
-[DMX Control](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/DMX-Control.html)
+[DMX Control](https://ditronix.github.io/projects/wren/DMX-Control)
 
 [DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)
 

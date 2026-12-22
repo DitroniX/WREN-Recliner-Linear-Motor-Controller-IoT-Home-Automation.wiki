@@ -1,6 +1,6 @@
 # WREN C5 Home firmware updates
 
-[WREN C5 Home](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html) · [Bluetooth](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Bluetooth.html) · [Wi-Fi](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Wi-Fi.html) · [Home Assistant and ESPHome](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html) · [Firmware updates](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Firmware-Updates.html)
+[WREN C5 Home](https://ditronix.github.io/projects/wren/WREN-C5-Home) · [Bluetooth](https://ditronix.github.io/projects/wren/WREN-C5-Home-Bluetooth) · [Wi-Fi](https://ditronix.github.io/projects/wren/WREN-C5-Home-Wi-Fi) · [Home Assistant and ESPHome](https://ditronix.github.io/projects/wren/Home-Assistant-and-ESPHome) · [Firmware updates](https://ditronix.github.io/projects/wren/WREN-C5-Home-Firmware-Updates)
 
 > **Android preview.** The phone update sequence below was captured on a spare board with a private test build. Check the Android listing before relying on it in the Play version.
 
@@ -15,7 +15,7 @@ An update to **board firmware** changes the software running on the WREN C5 boar
 3. Review the offered version and select **Update**. The board checks for updates automatically and waits for you to start the installation.
 4. Keep the board powered, connected to Wi-Fi and stopped. After it restarts, wait for the device to come back online and check the installed version.
 
-[Home Assistant and ESPHome guide](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html)
+[Home Assistant and ESPHome guide](https://ditronix.github.io/projects/wren/Home-Assistant-and-ESPHome)
 
 ## Update from the Android app
 
@@ -29,18 +29,18 @@ Use a WREN C5 Home Android build and board firmware that support phone-initiated
 | **Reconnecting** | The board restarts. The disabled connection button reads **Reconnecting…** while the app restores the existing Bluetooth connection. |
 | **Verified** | Once the app reads the expected firmware version, it shows a success message and restores **Disconnect**. You can also check the version under **About**. |
 
-![Five stages of a WREN C5 Home firmware update on Android](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/android-ota-timeline.png)
+![Five stages of a WREN C5 Home firmware update on Android](https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/android-ota-timeline.png)
 ### Update without Home Assistant
 
 With a compatible Android app and board firmware, you can start an update from your phone even when Home Assistant is offline or absent. The phone sends the request over Bluetooth, and the board downloads the update over Wi-Fi. Leave the board connected to a Wi-Fi network with internet access until the update finishes.
 
 The screenshot shows this bench test in progress with Home Assistant disconnected.
 
-![The Android app shows firmware installation in progress with Home Assistant disconnected](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/android-ota-install-no-home-assistant.png)
+![The Android app shows firmware installation in progress with Home Assistant disconnected](https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/android-ota-install-no-home-assistant.png)
 
 If the app cannot verify the new version, the connection button becomes available again after a timeout. Reconnect and check **About** before retrying.
 
-[Board Wi-Fi setup and screenshots](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Wi-Fi.html)
+[Board Wi-Fi setup and screenshots](https://ditronix.github.io/projects/wren/WREN-C5-Home-Wi-Fi)
 
 ## Install over USB
 

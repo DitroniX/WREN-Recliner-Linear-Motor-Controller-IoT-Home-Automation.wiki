@@ -2,7 +2,7 @@
 
 WREN C5 Home can add Bluetooth and Home Assistant control to a compatible electrically adjustable bed while keeping its original buttons or wired handset. Depending on the bed, one or two low-voltage DC actuators can raise and lower sections such as the head and foot.
 
-![WREN C5 electric bed control with the original handset, Home Assistant, ESPHome, voice control, and a compatibility checklist](https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Datasheets%20and%20Information/wren-c5-electric-bed-compatibility-rounded.svg)
+![WREN C5 electric bed control with the original handset, Home Assistant, ESPHome, voice control, and a compatibility checklist](https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/wren-c5-electric-bed-compatibility-rounded.svg)
 
 ## Check the connector first
 
@@ -16,13 +16,13 @@ Disconnect mains power and any backup battery before unplugging or reconnecting 
 
 ## Wiring and controls in practice
 
-<img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/adjustable-bed-wiring-examples.jpg" width="100%" alt="Three supplied photographs showing a cable join, under-frame wiring and a built-in control panel">
+<img src="https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/adjustable-bed-wiring-examples.jpg" width="100%" alt="Three supplied photographs showing a cable join, under-frame wiring and a built-in control panel">
 
 From left to right, the photos show an inline cable join, a wider view of the under-frame wiring, and a built-in button panel. Use the bed and control-box labels to identify the parts on your own model.
 
 ## Handset and control-box examples
 
-<img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/adjustable-bed-handset-examples.jpg" width="100%" alt="From left to right: Arjo Contura 480 eight-pin plug, Arjo Enterprise ACPHNE14-20 controller, Casa eight-button handset, and an eight-pin hospital bed handset">
+<img src="https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/adjustable-bed-handset-examples.jpg" width="100%" alt="From left to right: Arjo Contura 480 eight-pin plug, Arjo Enterprise ACPHNE14-20 controller, Casa eight-button handset, and an eight-pin hospital bed handset">
 
 These examples show different handset and connector designs. Check the exact part number and control box before using a replacement or planning a WREN installation.
 
@@ -63,7 +63,7 @@ The channel numbers describe the control interface. Check the bed documentation 
 
 Start with the bed maker or supplier, then use the separate handset, actuator and control-box labels to find the relevant manuals. Examples from the supplied list include [Willowbrook](https://willowbrook.co.uk/adjustable-beds/), [Adjustable Bed Factory](https://www.adjustablebedfactory.com/), [Adjustamatic](https://www.adjustamatic.co.uk/), [Adjust-A-Bed](https://www.adjust-a-bed.co.uk/) and [Leggett & Platt](https://leggett.com/ispa/adjustable-beds). These are starting points for identifying a model and its parts. WREN compatibility must be checked for the exact bed and control system.
 
-[WREN DIN wiring reference](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-DIN-Connections.html) · [Electric recliner connector guide](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Electric-Recliner-Chair-Connector.html) · [WREN C5 Home setup](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html)
+[WREN DIN wiring reference](https://ditronix.github.io/projects/wren/WREN-DIN-Connections) · [Electric recliner connector guide](https://ditronix.github.io/projects/wren/Electric-Recliner-Chair-Connector) · [WREN C5 Home setup](https://ditronix.github.io/projects/wren/WREN-C5-Home)
 
 [DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)
 

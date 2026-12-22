@@ -2,7 +2,7 @@
 
 Explore using WREN C5 and a compatible low-voltage DC linear actuator to open and close a greenhouse roof vent. Start with a single vent you can operate manually, then decide whether environmental readings would make automation useful.
 
-![Greenhouse roof vent moved by a linear actuator, with WREN C5 control options](https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Datasheets%20and%20Information/wren-c5-greenhouse-ventilation.png)
+![Greenhouse roof vent moved by a linear actuator, with WREN C5 control options](https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/wren-c5-greenhouse-ventilation.png)
 
 ## Why explore it?
 
@@ -12,7 +12,7 @@ Explore using WREN C5 and a compatible low-voltage DC linear actuator to open an
 
 ## The Android app
 
-<figure><img src="https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/docs/brochure/wren-c5-home-device-selection.png" width="250" loading="lazy" alt="WREN C5 Home Bluetooth device selection screen"><figcaption>Find and select your controller in the WREN C5 Home Android app.</figcaption></figure>
+<figure><img src="https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/wren-c5-home-device-selection.png" width="250" loading="lazy" alt="WREN C5 Home Bluetooth device selection screen"><figcaption>Find and select your controller in the WREN C5 Home Android app.</figcaption></figure>
 
 ## Where to start
 

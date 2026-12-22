@@ -14,15 +14,15 @@ The Electronic Hardware Lockout operates independently of the MCU.  It does thou
 
 Example of some bench testing of the original WREN 12S:
 
-![Example of some WREN Bench testing](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%2012S%20SDK%20%20Production%20Electrical%20Testing.jpg)
+![Example of some WREN Bench testing](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Images/WREN%2012S%20SDK%20%20Production%20Electrical%20Testing.jpg)
 
 
 ### WREN Test Jig example with Controller
 
-![WREN Test Jig with Controller](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20Test%20Jig%20with%20Controller.jpg)
+![WREN Test Jig with Controller](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Images/WREN%20Test%20Jig%20with%20Controller.jpg)
 
 ## Related wiki pages
 
 [WREN C5 Home setup](WREN-C5-Home) · [Firmware functions and safety](WREN-C5-Firmware) · [Serial monitoring](COM-Serial-Port-Monitor)
 
-[GPIO pin matrix](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/GPIO-Pin-Matrix.html) · [TCA6408A GPIO expander](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/TCA6408A-GPIO-Expander.html) · [Schematic diagrams](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Schematic-Diagrams.html)
+[GPIO pin matrix](https://ditronix.github.io/projects/wren/GPIO-Pin-Matrix) · [TCA6408A GPIO expander](https://ditronix.github.io/projects/wren/TCA6408A-GPIO-Expander) · [Schematic diagrams](https://ditronix.github.io/projects/wren/Schematic-Diagrams)

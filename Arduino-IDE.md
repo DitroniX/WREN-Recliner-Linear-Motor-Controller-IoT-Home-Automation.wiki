@@ -25,9 +25,9 @@ For a first USB bench test, disconnect the motor loads. Use a USB data cable and
 1. Under **Tools → Board**, choose **ESP32C5 Dev Module** or the equivalent ESP32-C5 development profile supplied by the installed package.
 2. Under **Tools → Port**, choose the serial port that appears when the board is plugged in. On Windows it appears as a COM port.
 
-![ESP32-C5 board selection in Arduino IDE](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/Arduino%20ESP32C5%20Dev%20Selection.png)
+![ESP32-C5 board selection in Arduino IDE](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Guides/Arduino%20ESP32C5%20Dev%20Selection.png)
 
-![Board and serial port picker in Arduino IDE](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/Arduino%20IDE%20ESP32-C5%20Board%20and%20Port.png)
+![Board and serial port picker in Arduino IDE](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Guides/Arduino%20IDE%20ESP32-C5%20Board%20and%20Port.png)
 
 ## Verify and upload a sketch
 
@@ -53,9 +53,9 @@ For a first USB bench test, disconnect the motor loads. Use a USB data cable and
 
 [WREN C5 Home setup](WREN-C5-Home) · [Firmware functions and safety](WREN-C5-Firmware) · [USB flashing and OTA updates](WREN-C5-Home-Firmware-Updates)
 
-- [PlatformIO for ESP32-C5](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/PlatformIO-ESP32-C5.html)
-- [COM Serial Port Monitor](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/COM-Serial-Port-Monitor.html)
-- [WREN C5 GPIO pin matrix](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/GPIO-Pin-Matrix.html)
-- [Home Assistant and ESPHome](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html)
+- [PlatformIO for ESP32-C5](https://ditronix.github.io/projects/wren/PlatformIO-ESP32-C5)
+- [COM Serial Port Monitor](https://ditronix.github.io/projects/wren/COM-Serial-Port-Monitor)
+- [WREN C5 GPIO pin matrix](https://ditronix.github.io/projects/wren/GPIO-Pin-Matrix)
+- [Home Assistant and ESPHome](https://ditronix.github.io/projects/wren/Home-Assistant-and-ESPHome)
 
 [DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)

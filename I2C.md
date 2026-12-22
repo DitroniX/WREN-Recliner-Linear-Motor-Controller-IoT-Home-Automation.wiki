@@ -13,7 +13,7 @@ Address | Device
 
 [WREN C5 Home setup](WREN-C5-Home) · [Firmware functions and safety](WREN-C5-Firmware)
 
-[GPIO pin matrix](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/GPIO-Pin-Matrix.html) · [TCA6408A GPIO expander](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/TCA6408A-GPIO-Expander.html) · [Schematic diagrams](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Schematic-Diagrams.html)
+[GPIO pin matrix](https://ditronix.github.io/projects/wren/GPIO-Pin-Matrix) · [TCA6408A GPIO expander](https://ditronix.github.io/projects/wren/TCA6408A-GPIO-Expander) · [Schematic diagrams](https://ditronix.github.io/projects/wren/Schematic-Diagrams)
 
 ## Related board reference
 

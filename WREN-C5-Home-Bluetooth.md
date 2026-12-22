@@ -7,9 +7,9 @@
 - Match the short board ID when several boards have similar names. In **About**, check the board name, Bluetooth address, firmware version and Wi-Fi IP.
 - The blue LED shows one short flash per second without a Bluetooth client and two short flashes per second when connected. Two longer flashes indicate a successful Wi-Fi join on firmware that supports that indication. [Board buttons, LED meanings and fault acknowledgement](WREN-C5-Firmware)
 - After a fault, stop motion and correct the cause before acknowledging it. The physical button is **PROGRAM (PGM / S1)**. Firmware clears its latch only when the safety signal has cleared and the board is stopped. [Safety and interlock details](WREN-C5-Firmware#what-clears-the-safety-interlock)
-- Use **Configuration → Board Wi-Fi setup** to connect the board for its read-only browser dashboard, Home Assistant discovery and OTA updates. [Home Assistant device setup](WREN-C5-Home-Assistant) · [Firmware updates](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Firmware-Updates.html)
+- Use **Configuration → Board Wi-Fi setup** to connect the board for its read-only browser dashboard, Home Assistant discovery and OTA updates. [Home Assistant device setup](WREN-C5-Home-Assistant) · [Firmware updates](https://ditronix.github.io/projects/wren/WREN-C5-Home-Firmware-Updates)
 
-[WREN C5 Home](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html) · [Bluetooth](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Bluetooth.html) · [Wi-Fi](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Wi-Fi.html) · [Home Assistant and ESPHome](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html) · [Firmware updates](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Firmware-Updates.html)
+[WREN C5 Home](https://ditronix.github.io/projects/wren/WREN-C5-Home) · [Bluetooth](https://ditronix.github.io/projects/wren/WREN-C5-Home-Bluetooth) · [Wi-Fi](https://ditronix.github.io/projects/wren/WREN-C5-Home-Wi-Fi) · [Home Assistant and ESPHome](https://ditronix.github.io/projects/wren/Home-Assistant-and-ESPHome) · [Firmware updates](https://ditronix.github.io/projects/wren/WREN-C5-Home-Firmware-Updates)
 
 ## Connect to your board
 
@@ -20,13 +20,13 @@
 
 | Find your board | Confirm the connection |
 | --- | --- |
-| <img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/board-bluetooth-discovery-cropped.png" width="325" alt="Find your WREN C5 dialog listing Chair 1 and Chair 2"> | <img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/board-bluetooth-connected-cropped.png" width="325" alt="WREN C5 Home connected to Chair 1"> |
+| <img src="https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/board-bluetooth-discovery-cropped.png" width="325" alt="Find your WREN C5 dialog listing Chair 1 and Chair 2"> | <img src="https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/board-bluetooth-connected-cropped.png" width="325" alt="WREN C5 Home connected to Chair 1"> |
 
 ## Reconnect to a board
 
 Under **Configuration**, enable **Auto-connect on open** to reconnect to the remembered board when the app opens. To switch boards, tap **Disconnect**, then **Search** and select the other board.
 
-<img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/board-bluetooth-configuration-cropped.png" width="325" alt="Configuration with Auto-connect on open checked">
+<img src="https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/board-bluetooth-configuration-cropped.png" width="325" alt="Configuration with Auto-connect on open checked">
 
 If the board is missing from search, check that it has power and is nearby. If another app is connected to that board, disconnect it and try again.
 
@@ -34,6 +34,6 @@ If the board is missing from search, check that it has power and is nearby. If a
 
 Use **Configuration** to name the selected board or open **Board Wi-Fi setup**. Direct Bluetooth control and the original wired handset work with board Wi-Fi off. The Wi-Fi and Home Assistant indicators report the selected board’s status.
 
-[WREN C5 Home](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html) · [Bluetooth](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Bluetooth.html) · [Wi-Fi](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Wi-Fi.html) · [Home Assistant and ESPHome](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html) · [Firmware updates](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Firmware-Updates.html)
+[WREN C5 Home](https://ditronix.github.io/projects/wren/WREN-C5-Home) · [Bluetooth](https://ditronix.github.io/projects/wren/WREN-C5-Home-Bluetooth) · [Wi-Fi](https://ditronix.github.io/projects/wren/WREN-C5-Home-Wi-Fi) · [Home Assistant and ESPHome](https://ditronix.github.io/projects/wren/Home-Assistant-and-ESPHome) · [Firmware updates](https://ditronix.github.io/projects/wren/WREN-C5-Home-Firmware-Updates)
 
 [DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)

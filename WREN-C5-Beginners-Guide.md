@@ -2,7 +2,7 @@
 
 WREN C5 is a controller for compatible low-voltage linear actuators. An actuator moves in and out to raise a footrest, adjust a bed, open a vent or tilt a solar panel. WREN receives a movement request, drives the actuator and reports board status.
 
-![WREN C5 system diagram showing the controller, an Android phone over Bluetooth, Home Assistant over Wi-Fi, and wired integration options](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-c5-home-integration-diagram.png)
+![WREN C5 system diagram showing the controller, an Android phone over Bluetooth, Home Assistant over Wi-Fi, and wired integration options](https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/wren-c5-home-integration-diagram.png)
 
 ## Three ways to control it
 

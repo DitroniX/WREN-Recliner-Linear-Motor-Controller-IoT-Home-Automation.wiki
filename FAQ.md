@@ -1,8 +1,8 @@
 # Welcome to the **WREN** FAQ
 
-[Bluetooth setup](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Bluetooth.html) · [Board Wi-Fi setup](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Wi-Fi.html) · [Firmware updates](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Firmware-Updates.html)
+[Bluetooth setup](https://ditronix.github.io/projects/wren/WREN-C5-Home-Bluetooth) · [Board Wi-Fi setup](https://ditronix.github.io/projects/wren/WREN-C5-Home-Wi-Fi) · [Firmware updates](https://ditronix.github.io/projects/wren/WREN-C5-Home-Firmware-Updates)
 
-![WREN Board](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Datasheets%20and%20Information/WREN%20-%20Board.png)
+![WREN Board](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Images/WREN%20-%20Board.png)
 
 [Home app](#wren-c5-home-and-the-android-app) · [Home Assistant](#home-assistant-and-esphome) · [RS485 and DMX](#rs485-and-dmx) · [Hardware and installation](#hardware-and-installation)
 
@@ -14,11 +14,11 @@ New boards ship with WREN C5 Home firmware. It supports the wired controls, dire
 
 ### Where do I get the Android app?
 
-Anyone with a compatible Android phone or tablet is welcome to request early access. [See how to request access, opt in and install](https://docs.ditronix.net/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home#android-early-access).
+Anyone with a compatible Android phone or tablet is welcome to request early access. [See how to request access, opt in and install](https://docs.ditronix.net/projects/wren/WREN-C5-Home#android-early-access).
 
 ### Do I need Wi-Fi to use the app or the wired handset?
 
-The Android app connects directly to the board over Bluetooth LE. The original wired controls also work without Wi-Fi. Connect the board to Wi-Fi when you want to use Home Assistant. [WREN C5 Home quick start](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html)
+The Android app connects directly to the board over Bluetooth LE. The original wired controls also work without Wi-Fi. Connect the board to Wi-Fi when you want to use Home Assistant. [WREN C5 Home quick start](https://ditronix.github.io/projects/wren/WREN-C5-Home)
 
 ### How do I tell my boards apart in the app?
 
@@ -36,37 +36,37 @@ The BLE Demo provides Android and Windows tools for bench testing and board brin
 
 ### How do I add WREN C5 Home to Home Assistant?
 
-In the Android app, open **Configuration → Board Wi-Fi setup** (called **Wi-Fi setup for Home Assistant** in earlier builds), then scan a Wi-Fi QR code or enter the network details manually. In Home Assistant, go to **Settings → Devices & services** and select **Add** on the WREN card under **Discovered**. [Quick-start instructions](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html#quick-start)
+In the Android app, open **Configuration → Board Wi-Fi setup** (called **Wi-Fi setup for Home Assistant** in earlier builds), then scan a Wi-Fi QR code or enter the network details manually. In Home Assistant, go to **Settings → Devices & services** and select **Add** on the WREN card under **Discovered**. [Quick-start instructions](https://ditronix.github.io/projects/wren/WREN-C5-Home#quick-start)
 
 ### What does the WREN device show in Home Assistant?
 
-The ESPHome integration exposes motor controls, board status and diagnostics such as supply voltage, board temperature and the saved RS485 address. Use the Home Assistant dashboard in a browser or the Home Assistant app on Android, iPhone or iPad. [Home Assistant and ESPHome guide](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html)
+The ESPHome integration exposes motor controls, board status and diagnostics such as supply voltage, board temperature and the saved RS485 address. Use the Home Assistant dashboard in a browser or the Home Assistant app on Android, iPhone or iPad. [Home Assistant and ESPHome guide](https://ditronix.github.io/projects/wren/Home-Assistant-and-ESPHome)
 
 ### How do I update WREN C5 Home firmware?
 
-With OTA-enabled firmware and Wi-Fi, the board checks for updates automatically. To install an available release, select **Update** under **WREN C5 Home Firmware** in Home Assistant while the motors are stopped. [Firmware update options](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html#firmware-update-options) Boards running **1.2612.1** need one USB flash to enable OTA. [USB flashing instructions](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board#before-you-flash)
+With OTA-enabled firmware and Wi-Fi, the board checks for updates automatically. To install an available release, select **Update** under **WREN C5 Home Firmware** in Home Assistant while the motors are stopped. [Firmware update options](https://ditronix.github.io/projects/wren/Home-Assistant-and-ESPHome#firmware-update-options) Boards running **1.2612.1** need one USB flash to enable OTA. [USB flashing instructions](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board#before-you-flash)
 
 ### Do I need to write ESPHome YAML?
 
-WREN C5 Home already has the ESPHome integration built in. Developers can also build custom firmware from the YAML examples and choose which controls and diagnostics to expose. MQTT would be a custom firmware route. [Factory firmware and YAML development routes](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html)
+WREN C5 Home already has the ESPHome integration built in. Developers can also build custom firmware from the YAML examples and choose which controls and diagnostics to expose. MQTT would be a custom firmware route. [Factory firmware and YAML development routes](https://ditronix.github.io/projects/wren/Home-Assistant-and-ESPHome)
 
 ## RS485 and DMX
 
 ### How do I enable RS485 and assign an address?
 
-Connect to the board in the WREN C5 Home Android app. In **Configuration**, enter an unused address from **2 to 126**, tap **Save**, and set **Port** to **RS485**. The address is stored on the board. Use a unique address for each board on the bus. The port is Off by default. [RS485 setup with screenshot](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/RS485-Control.html#enable-rs485-from-the-android-app)
+Connect to the board in the WREN C5 Home Android app. In **Configuration**, enter an unused address from **2 to 126**, tap **Save**, and set **Port** to **RS485**. The address is stored on the board. Use a unique address for each board on the bus. The port is Off by default. [RS485 setup with screenshot](https://ditronix.github.io/projects/wren/RS485-Control#enable-rs485-from-the-android-app)
 
 ### What does the RS485 ALIVE message tell me?
 
-The bench firmware sends a text announcement at **9,600 baud, 8N1** when RS485 is enabled or its active address changes. It identifies the board and reports the configured address, interface MAC addresses, and firmware and hardware versions. [RS485 control guide](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/RS485-Control.html)
+The bench firmware sends a text announcement at **9,600 baud, 8N1** when RS485 is enabled or its active address changes. It identifies the board and reports the configured address, interface MAC addresses, and firmware and hardware versions. [RS485 control guide](https://ditronix.github.io/projects/wren/RS485-Control)
 
 ### Can RS485 run a row of cinema chairs as a group?
 
-RS485 provides the shared wiring and selectable board addresses. The linked-chair motion commands, group addressing and coordinator are still provisional. Each chair keeps its own wired controls. [Cinema wiring and draft commands](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/RS485-Control.html#control-a-row-of-home-cinema-recliners)
+RS485 provides the shared wiring and selectable board addresses. The linked-chair motion commands, group addressing and coordinator are still provisional. Each chair keeps its own wired controls. [Cinema wiring and draft commands](https://ditronix.github.io/projects/wren/RS485-Control#control-a-row-of-home-cinema-recliners)
 
 ### Can I control WREN C5 over DMX today?
 
-DMX is greyed out in the current WREN C5 Home app. The proposed DMX512 mode uses the same physical interface as RS485 and reserves two channels per chair for action and arming. [DMX profile and RS485 command comparison](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/DMX-Control.html)
+DMX is greyed out in the current WREN C5 Home app. The proposed DMX512 mode uses the same physical interface as RS485 and reserves two channels per chair for action and arming. [DMX profile and RS485 command comparison](https://ditronix.github.io/projects/wren/DMX-Control)
 
 ## Hardware and installation
 

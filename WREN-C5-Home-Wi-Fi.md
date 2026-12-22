@@ -1,6 +1,6 @@
 # WREN C5 Home – Wi-Fi
 
-[WREN C5 Home](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html) · [Bluetooth](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Bluetooth.html) · [Wi-Fi](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Wi-Fi.html) · [Home Assistant and ESPHome](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html) · [Firmware updates](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Firmware-Updates.html)
+[WREN C5 Home](https://ditronix.github.io/projects/wren/WREN-C5-Home) · [Bluetooth](https://ditronix.github.io/projects/wren/WREN-C5-Home-Bluetooth) · [Wi-Fi](https://ditronix.github.io/projects/wren/WREN-C5-Home-Wi-Fi) · [Home Assistant and ESPHome](https://ditronix.github.io/projects/wren/Home-Assistant-and-ESPHome) · [Firmware updates](https://ditronix.github.io/projects/wren/WREN-C5-Home-Firmware-Updates)
 
 ## Connect the board to Wi-Fi
 
@@ -19,9 +19,9 @@ Tick the box again to rejoin the saved network. **Connecting to Wi-Fi…** appea
 
 | Wi-Fi off | Connecting | Wi-Fi connected |
 | --- | --- | --- |
-| <img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/board-wifi-off.png" width="290" alt="Wi-Fi off with Bluetooth still available"> | <img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/board-wifi-connecting.png" width="290" alt="Board joining its saved network"> | <img src="https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/board-wifi-on.png" width="290" alt="Wi-Fi connected with the network name and IP address greyed out"> |
+| <img src="https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/board-wifi-off.png" width="290" alt="Wi-Fi off with Bluetooth still available"> | <img src="https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/board-wifi-connecting.png" width="290" alt="Board joining its saved network"> | <img src="https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/board-wifi-on.png" width="290" alt="Wi-Fi connected with the network name and IP address greyed out"> |
 
-[WREN C5 Home](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html) · [Bluetooth](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Bluetooth.html) · [Wi-Fi](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Wi-Fi.html) · [Home Assistant and ESPHome](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/Home-Assistant-and-ESPHome.html) · [Firmware updates](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Firmware-Updates.html)
+[WREN C5 Home](https://ditronix.github.io/projects/wren/WREN-C5-Home) · [Bluetooth](https://ditronix.github.io/projects/wren/WREN-C5-Home-Bluetooth) · [Wi-Fi](https://ditronix.github.io/projects/wren/WREN-C5-Home-Wi-Fi) · [Home Assistant and ESPHome](https://ditronix.github.io/projects/wren/Home-Assistant-and-ESPHome) · [Firmware updates](https://ditronix.github.io/projects/wren/WREN-C5-Home-Firmware-Updates)
 
 [DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)
 

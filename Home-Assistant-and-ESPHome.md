@@ -6,7 +6,7 @@ There are two ways to integrate a WREN C5 board. Use the complete WREN C5 Home f
 
 ## WREN C5 Home firmware
 
-[Bluetooth setup](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Bluetooth.html) · [Board Wi-Fi setup](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Wi-Fi.html) · [Firmware updates](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home-Firmware-Updates.html)
+[Bluetooth setup](https://ditronix.github.io/projects/wren/WREN-C5-Home-Bluetooth) · [Board Wi-Fi setup](https://ditronix.github.io/projects/wren/WREN-C5-Home-Wi-Fi) · [Firmware updates](https://ditronix.github.io/projects/wren/WREN-C5-Home-Firmware-Updates)
 
 New WREN C5 boards ship with WREN C5 Home installed. The board keeps its wired controls, supports direct Bluetooth control through the WREN C5 Home Android app, and connects to Home Assistant over Wi-Fi through the ESPHome integration.
 
@@ -14,7 +14,7 @@ New WREN C5 boards ship with WREN C5 Home installed. The board keeps its wired c
 2. In Home Assistant, open **Settings → Devices & services**. Under **Discovered**, select **Add** on the WREN C5 card.
 3. Open the WREN device page to find the motor controls, status and diagnostics.
 
-If you need to install or recover the firmware over USB, choose the factory binary for your board revision. [WREN C5 Home quick start](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/WREN-C5-Home.html) · [Firmware downloads and flashing guide](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board)
+If you need to install or recover the firmware over USB, choose the factory binary for your board revision. [WREN C5 Home quick start](https://ditronix.github.io/projects/wren/WREN-C5-Home) · [Firmware downloads and flashing guide](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code/WREN%20C5%20Home/WREN%20ESP32-C5%20Home%20Board)
 
 ## Firmware update options
 
@@ -31,11 +31,11 @@ WREN C5 Home supports over-the-air (OTA) updates from firmware **1.2612.2** on h
 
 On the WREN device page, scroll to **Configuration** and open **WREN C5 Home Firmware**. The board in this screenshot is already up to date.
 
-![Home Assistant Configuration card with WREN C5 Home Firmware at the bottom](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-home-firmware-configuration.png)
+![Home Assistant Configuration card with WREN C5 Home Firmware at the bottom](https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/wren-home-firmware-configuration.png)
 
 When a newer release is available, the dialog shows the installed and latest versions. Select **Update** while the motors are stopped. This screenshot shows a private update offer on the spare board. The displayed versions are bench test versions.
 
-![Home Assistant spare board screenshot showing Update available, both firmware versions and the Update button](https://raw.githubusercontent.com/wiki/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/images/wren-home-firmware-update-available.png)
+![Home Assistant spare board screenshot showing Update available, both firmware versions and the Update button](https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/wren-home-firmware-update-available.png)
 
 
 ## ESPHome YAML for development
@@ -54,6 +54,6 @@ The graphic below shows the WREN C5 ESPHome integration from the development exa
 
 [Firmware functions and safety](WREN-C5-Firmware)
 
-[Home Assistant questions in the FAQ](https://ditronix.github.io/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/FAQ.html#home-assistant-and-esphome)
+[Home Assistant questions in the FAQ](https://ditronix.github.io/projects/wren/FAQ#home-assistant-and-esphome)
 
 [DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)
