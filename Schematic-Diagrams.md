@@ -10,16 +10,16 @@
 Open a diagram in a new tab. The browser fits it to the window; click the image there to zoom to 100%. The diagram page also provides vector artwork and the device and interface overview.
 <!-- board-diagram:end -->
 
-## WREN C5 schematic downloads
+## Schematic PDF downloads
 
 Choose the revision matching your board. Revision **105** is the latest listed revision. Each revision is available in colour and BK (black).
 
 The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
 
-| Board revision | Colour PDF | BK PDF |
+| Board revision | Colour PDF | BK (black) PDF |
 | --- | --- | --- |
-| 105 — 1.2611.105 | [Colour](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Schematics/WREN%20ESP32C5%201.2611.105%20Schematic.pdf) | [BK — black](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Schematics/WREN%20ESP32C5%201.2611.105%20Schematic%20BK.pdf) |
-| 104 — 1.2610.104 | [Colour](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Schematics/WREN%20ESP32C5%201.2610.104%20Schematic.pdf) | [BK — black](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Schematics/WREN%20ESP32C5%201.2610.104%20Schematic%20BK.pdf) |
+| 105 — 1.2611.105 | [Colour](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Schematics/WREN%20ESP32C5%201.2611.105%20Schematic.pdf) | [BK (black)](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Schematics/WREN%20ESP32C5%201.2611.105%20Schematic%20BK.pdf) |
+| 104 — 1.2610.104 | [Colour](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Schematics/WREN%20ESP32C5%201.2610.104%20Schematic.pdf) | [BK (black)](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/blob/main/Documents/Schematics/WREN%20ESP32C5%201.2610.104%20Schematic%20BK.pdf) |
 
 ## Related wiki pages
 
