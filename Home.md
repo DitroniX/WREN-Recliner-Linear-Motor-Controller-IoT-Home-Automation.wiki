@@ -4,6 +4,12 @@
 
 Start with [WREN C5 Home](https://ditronix.github.io/projects/wren/WREN-C5-Home) for Android and Home Assistant setup, or see the [BLE Demo and Home feature comparison](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/tree/main/Code#ble-demo-and-home-feature-comparison).
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Code docs](https://docs.ditronix.net/code/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/) · [Home Assistant](https://docs.ditronix.net/projects/wren/Home-Assistant-and-ESPHome) · [FAQ](https://docs.ditronix.net/projects/wren/FAQ) · [Discussions](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/discussions)
+<!-- /ditronix-guide-links -->
+
 [WREN C5 Product Overview and A4 brochure](https://github.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/wiki/WREN-C5-Product-Overview)
 
 ## Updates
@@ -12,9 +18,6 @@ Start with [WREN C5 Home](https://ditronix.github.io/projects/wren/WREN-C5-Home)
 
 [![Android testers wanted for WREN C5 Home. Scan the QR code to download on Google Play.](https://raw.githubusercontent.com/DitroniX/WREN-Recliner-Linear-Motor-Controller-IoT-Home-Automation/main/Images/wren-c5-home-android-testers-strip.png)](WREN-C5-Home-Android-Early-Access)
 
-## Find a guide
-
-- **Set up WREN C5 Home** · [Home quick start](https://ditronix.github.io/projects/wren/WREN-C5-Home) · [Home Assistant and ESPHome](https://ditronix.github.io/projects/wren/Home-Assistant-and-ESPHome) · [Firmware update options](https://ditronix.github.io/projects/wren/Home-Assistant-and-ESPHome#firmware-update-options) · [FAQ](https://ditronix.github.io/projects/wren/FAQ) · [Bluetooth setup](https://ditronix.github.io/projects/wren/WREN-C5-Home-Bluetooth) · [Board Wi-Fi setup](https://ditronix.github.io/projects/wren/WREN-C5-Home-Wi-Fi) · [Firmware update guide](https://ditronix.github.io/projects/wren/WREN-C5-Home-Firmware-Updates)
 - **Fit a board or choose an actuator** · [Recliner connector](https://ditronix.github.io/projects/wren/Electric-Recliner-Chair-Connector) · [Electrically adjustable bed](https://ditronix.github.io/projects/wren/Electrically-Adjustable-Bed) · [DIN wiring](https://ditronix.github.io/projects/wren/WREN-DIN-Connections) · [Linear Motors](https://ditronix.github.io/projects/wren/Linear-Motors) · [Linear Motor Kit](https://ditronix.github.io/projects/wren/Linear-Motor-Kit)
 - **Link boards** · [RS485 Control](https://ditronix.github.io/projects/wren/RS485-Control) · [DMX proposal](https://ditronix.github.io/projects/wren/DMX-Control)
 - **Develop or troubleshoot** · [Arduino IDE](https://ditronix.github.io/projects/wren/Arduino-IDE) · [PlatformIO](https://ditronix.github.io/projects/wren/PlatformIO-ESP32-C5) · [Serial monitor](https://ditronix.github.io/projects/wren/COM-Serial-Port-Monitor) · [GPIO pin matrix](https://ditronix.github.io/projects/wren/GPIO-Pin-Matrix) · [I2C](https://ditronix.github.io/projects/wren/I2C) · [GPIO expander](https://ditronix.github.io/projects/wren/TCA6408A-GPIO-Expander) · [Schematics](https://ditronix.github.io/projects/wren/Schematic-Diagrams) · [Bench safety testing](https://ditronix.github.io/projects/wren/Bench-Safety-Circuit-Testing)
